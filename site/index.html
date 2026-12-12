@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>faultline: which service broke?</title>
+<meta name="description" content="Diagnose real recorded outages. faultline names the service that caused them from metrics alone, even when the alert is late.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 11h6V4h8' fill='none' stroke='%23257de0' stroke-width='2.500'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="name">faultline</p>
+    <h1>Every service is spiking. Which one broke?</h1>
+    <p class="lead">When one service fails, its neighbours spike too. faultline ignores the biggest spike and looks for the service whose metrics moved and <em>stayed</em> moved.</p>
+  </header>
+  <section aria-labelledby="try">
+    <h2 id="try">Diagnose a real outage</h2>
+    <p>Each recording is from a real microservice system where one fault was injected on purpose. The line marks when it started. Pick the cause.</p>
+    <div class="tasks" role="group" aria-label="Choose an outage" id="tasks"></div>
+    <div id="task"></div>
+  </section>
+  <section aria-labelledby="works">
+    <h2 id="works">Does it work?</h2>
+    <p>Tested on 270 outages that were only opened after the method was fixed. The score is how often the true cause is ranked first.</p>
+    <div class="stats" id="stats"></div>
+    <h3>Alerts are late. That breaks spike ranking.</h3>
+    <p>By the time an alert fires, the fault is already part of what looks normal. faultline skips the five minutes before the alert.</p>
+    <div class="legend"><span><i class="dot many"></i>faultline</span><span><i class="dot one"></i>Biggest spike</span><span><i class="dot third"></i>Biggest spike, robust</span></div>
+    <figure id="chart"></figure>
+    <details><summary>See the numbers</summary><div class="scroll"><table id="table"></table></div></details>
+  </section>
+  <section aria-labelledby="limits">
+    <h2 id="limits">Where it fails</h2>
+    <ul>
+      <li><strong>Lost network packets.</strong> It finds the cause first only 67% of the time.</li>
+      <li><strong>Bugs in code.</strong> On 90 outages caused by code changes it is right 74% of the time, about the same as the biggest spike (72%).</li>
+      <li><strong>The first 30 seconds.</strong> A lasting change needs time to show. Until about a minute in, the biggest spike is the better guess.</li>
+    </ul>
+    <p class="links"><a href="https://github.com/hruthik29/faultline">Code and method on GitHub</a></p>
+    <p class="note">Recordings: RCAEval by Luan Pham and co-authors (MIT licence).</p>
+  </section>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,2206 @@
+case,suite,system,fault,method,rank
+re1ob_adservice_cpu_1,RE1,Online Boutique,cpu,faultline,1
+re1ob_adservice_cpu_1,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_adservice_cpu_1,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_adservice_cpu_2,RE1,Online Boutique,cpu,faultline,1
+re1ob_adservice_cpu_2,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_adservice_cpu_2,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_adservice_cpu_3,RE1,Online Boutique,cpu,faultline,1
+re1ob_adservice_cpu_3,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_adservice_cpu_3,RE1,Online Boutique,cpu,"biggest spike, robust",1
+re1ob_adservice_cpu_4,RE1,Online Boutique,cpu,faultline,1
+re1ob_adservice_cpu_4,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_adservice_cpu_4,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_adservice_cpu_5,RE1,Online Boutique,cpu,faultline,1
+re1ob_adservice_cpu_5,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_adservice_cpu_5,RE1,Online Boutique,cpu,"biggest spike, robust",1
+re1ob_adservice_delay_1,RE1,Online Boutique,delay,faultline,1
+re1ob_adservice_delay_1,RE1,Online Boutique,delay,biggest spike,1
+re1ob_adservice_delay_1,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_adservice_delay_2,RE1,Online Boutique,delay,faultline,1
+re1ob_adservice_delay_2,RE1,Online Boutique,delay,biggest spike,2
+re1ob_adservice_delay_2,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_adservice_delay_3,RE1,Online Boutique,delay,faultline,1
+re1ob_adservice_delay_3,RE1,Online Boutique,delay,biggest spike,1
+re1ob_adservice_delay_3,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_adservice_delay_4,RE1,Online Boutique,delay,faultline,1
+re1ob_adservice_delay_4,RE1,Online Boutique,delay,biggest spike,1
+re1ob_adservice_delay_4,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_adservice_delay_5,RE1,Online Boutique,delay,faultline,1
+re1ob_adservice_delay_5,RE1,Online Boutique,delay,biggest spike,1
+re1ob_adservice_delay_5,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_adservice_disk_1,RE1,Online Boutique,disk,faultline,1
+re1ob_adservice_disk_1,RE1,Online Boutique,disk,biggest spike,1
+re1ob_adservice_disk_1,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_adservice_disk_2,RE1,Online Boutique,disk,faultline,1
+re1ob_adservice_disk_2,RE1,Online Boutique,disk,biggest spike,2
+re1ob_adservice_disk_2,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_adservice_disk_3,RE1,Online Boutique,disk,faultline,1
+re1ob_adservice_disk_3,RE1,Online Boutique,disk,biggest spike,1
+re1ob_adservice_disk_3,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_adservice_disk_4,RE1,Online Boutique,disk,faultline,1
+re1ob_adservice_disk_4,RE1,Online Boutique,disk,biggest spike,2
+re1ob_adservice_disk_4,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_adservice_disk_5,RE1,Online Boutique,disk,faultline,1
+re1ob_adservice_disk_5,RE1,Online Boutique,disk,biggest spike,1
+re1ob_adservice_disk_5,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_adservice_loss_1,RE1,Online Boutique,loss,faultline,1
+re1ob_adservice_loss_1,RE1,Online Boutique,loss,biggest spike,1
+re1ob_adservice_loss_1,RE1,Online Boutique,loss,"biggest spike, robust",2
+re1ob_adservice_loss_2,RE1,Online Boutique,loss,faultline,2
+re1ob_adservice_loss_2,RE1,Online Boutique,loss,biggest spike,3
+re1ob_adservice_loss_2,RE1,Online Boutique,loss,"biggest spike, robust",4
+re1ob_adservice_loss_3,RE1,Online Boutique,loss,faultline,1
+re1ob_adservice_loss_3,RE1,Online Boutique,loss,biggest spike,2
+re1ob_adservice_loss_3,RE1,Online Boutique,loss,"biggest spike, robust",2
+re1ob_adservice_loss_4,RE1,Online Boutique,loss,faultline,3
+re1ob_adservice_loss_4,RE1,Online Boutique,loss,biggest spike,1
+re1ob_adservice_loss_4,RE1,Online Boutique,loss,"biggest spike, robust",2
+re1ob_adservice_loss_5,RE1,Online Boutique,loss,faultline,7
+re1ob_adservice_loss_5,RE1,Online Boutique,loss,biggest spike,3
+re1ob_adservice_loss_5,RE1,Online Boutique,loss,"biggest spike, robust",4
+re1ob_adservice_mem_1,RE1,Online Boutique,mem,faultline,1
+re1ob_adservice_mem_1,RE1,Online Boutique,mem,biggest spike,1
+re1ob_adservice_mem_1,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_adservice_mem_2,RE1,Online Boutique,mem,faultline,1
+re1ob_adservice_mem_2,RE1,Online Boutique,mem,biggest spike,1
+re1ob_adservice_mem_2,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_adservice_mem_3,RE1,Online Boutique,mem,faultline,1
+re1ob_adservice_mem_3,RE1,Online Boutique,mem,biggest spike,1
+re1ob_adservice_mem_3,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_adservice_mem_4,RE1,Online Boutique,mem,faultline,1
+re1ob_adservice_mem_4,RE1,Online Boutique,mem,biggest spike,1
+re1ob_adservice_mem_4,RE1,Online Boutique,mem,"biggest spike, robust",3
+re1ob_adservice_mem_5,RE1,Online Boutique,mem,faultline,1
+re1ob_adservice_mem_5,RE1,Online Boutique,mem,biggest spike,1
+re1ob_adservice_mem_5,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_cartservice_cpu_1,RE1,Online Boutique,cpu,faultline,1
+re1ob_cartservice_cpu_1,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_cartservice_cpu_1,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_cartservice_cpu_2,RE1,Online Boutique,cpu,faultline,1
+re1ob_cartservice_cpu_2,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_cartservice_cpu_2,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_cartservice_cpu_3,RE1,Online Boutique,cpu,faultline,1
+re1ob_cartservice_cpu_3,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_cartservice_cpu_3,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_cartservice_cpu_4,RE1,Online Boutique,cpu,faultline,1
+re1ob_cartservice_cpu_4,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_cartservice_cpu_4,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_cartservice_cpu_5,RE1,Online Boutique,cpu,faultline,1
+re1ob_cartservice_cpu_5,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_cartservice_cpu_5,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_cartservice_delay_1,RE1,Online Boutique,delay,faultline,1
+re1ob_cartservice_delay_1,RE1,Online Boutique,delay,biggest spike,1
+re1ob_cartservice_delay_1,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_cartservice_delay_2,RE1,Online Boutique,delay,faultline,1
+re1ob_cartservice_delay_2,RE1,Online Boutique,delay,biggest spike,1
+re1ob_cartservice_delay_2,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_cartservice_delay_3,RE1,Online Boutique,delay,faultline,1
+re1ob_cartservice_delay_3,RE1,Online Boutique,delay,biggest spike,1
+re1ob_cartservice_delay_3,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_cartservice_delay_4,RE1,Online Boutique,delay,faultline,1
+re1ob_cartservice_delay_4,RE1,Online Boutique,delay,biggest spike,2
+re1ob_cartservice_delay_4,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_cartservice_delay_5,RE1,Online Boutique,delay,faultline,1
+re1ob_cartservice_delay_5,RE1,Online Boutique,delay,biggest spike,1
+re1ob_cartservice_delay_5,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_cartservice_disk_1,RE1,Online Boutique,disk,faultline,1
+re1ob_cartservice_disk_1,RE1,Online Boutique,disk,biggest spike,1
+re1ob_cartservice_disk_1,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_cartservice_disk_2,RE1,Online Boutique,disk,faultline,1
+re1ob_cartservice_disk_2,RE1,Online Boutique,disk,biggest spike,2
+re1ob_cartservice_disk_2,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_cartservice_disk_3,RE1,Online Boutique,disk,faultline,2
+re1ob_cartservice_disk_3,RE1,Online Boutique,disk,biggest spike,1
+re1ob_cartservice_disk_3,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_cartservice_disk_4,RE1,Online Boutique,disk,faultline,1
+re1ob_cartservice_disk_4,RE1,Online Boutique,disk,biggest spike,2
+re1ob_cartservice_disk_4,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_cartservice_disk_5,RE1,Online Boutique,disk,faultline,1
+re1ob_cartservice_disk_5,RE1,Online Boutique,disk,biggest spike,1
+re1ob_cartservice_disk_5,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_cartservice_loss_1,RE1,Online Boutique,loss,faultline,1
+re1ob_cartservice_loss_1,RE1,Online Boutique,loss,biggest spike,1
+re1ob_cartservice_loss_1,RE1,Online Boutique,loss,"biggest spike, robust",1
+re1ob_cartservice_loss_2,RE1,Online Boutique,loss,faultline,1
+re1ob_cartservice_loss_2,RE1,Online Boutique,loss,biggest spike,6
+re1ob_cartservice_loss_2,RE1,Online Boutique,loss,"biggest spike, robust",2
+re1ob_cartservice_loss_3,RE1,Online Boutique,loss,faultline,1
+re1ob_cartservice_loss_3,RE1,Online Boutique,loss,biggest spike,1
+re1ob_cartservice_loss_3,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_cartservice_loss_4,RE1,Online Boutique,loss,faultline,1
+re1ob_cartservice_loss_4,RE1,Online Boutique,loss,biggest spike,2
+re1ob_cartservice_loss_4,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_cartservice_loss_5,RE1,Online Boutique,loss,faultline,1
+re1ob_cartservice_loss_5,RE1,Online Boutique,loss,biggest spike,2
+re1ob_cartservice_loss_5,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_cartservice_mem_1,RE1,Online Boutique,mem,faultline,1
+re1ob_cartservice_mem_1,RE1,Online Boutique,mem,biggest spike,1
+re1ob_cartservice_mem_1,RE1,Online Boutique,mem,"biggest spike, robust",3
+re1ob_cartservice_mem_2,RE1,Online Boutique,mem,faultline,1
+re1ob_cartservice_mem_2,RE1,Online Boutique,mem,biggest spike,1
+re1ob_cartservice_mem_2,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_cartservice_mem_3,RE1,Online Boutique,mem,faultline,1
+re1ob_cartservice_mem_3,RE1,Online Boutique,mem,biggest spike,1
+re1ob_cartservice_mem_3,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_cartservice_mem_4,RE1,Online Boutique,mem,faultline,1
+re1ob_cartservice_mem_4,RE1,Online Boutique,mem,biggest spike,2
+re1ob_cartservice_mem_4,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_cartservice_mem_5,RE1,Online Boutique,mem,faultline,1
+re1ob_cartservice_mem_5,RE1,Online Boutique,mem,biggest spike,1
+re1ob_cartservice_mem_5,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_checkoutservice_cpu_1,RE1,Online Boutique,cpu,faultline,1
+re1ob_checkoutservice_cpu_1,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_checkoutservice_cpu_1,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_checkoutservice_cpu_2,RE1,Online Boutique,cpu,faultline,1
+re1ob_checkoutservice_cpu_2,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_checkoutservice_cpu_2,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_checkoutservice_cpu_3,RE1,Online Boutique,cpu,faultline,1
+re1ob_checkoutservice_cpu_3,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_checkoutservice_cpu_3,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_checkoutservice_cpu_4,RE1,Online Boutique,cpu,faultline,1
+re1ob_checkoutservice_cpu_4,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_checkoutservice_cpu_4,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_checkoutservice_cpu_5,RE1,Online Boutique,cpu,faultline,1
+re1ob_checkoutservice_cpu_5,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_checkoutservice_cpu_5,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_checkoutservice_delay_1,RE1,Online Boutique,delay,faultline,1
+re1ob_checkoutservice_delay_1,RE1,Online Boutique,delay,biggest spike,1
+re1ob_checkoutservice_delay_1,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_checkoutservice_delay_2,RE1,Online Boutique,delay,faultline,1
+re1ob_checkoutservice_delay_2,RE1,Online Boutique,delay,biggest spike,1
+re1ob_checkoutservice_delay_2,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_checkoutservice_delay_3,RE1,Online Boutique,delay,faultline,1
+re1ob_checkoutservice_delay_3,RE1,Online Boutique,delay,biggest spike,1
+re1ob_checkoutservice_delay_3,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_checkoutservice_delay_4,RE1,Online Boutique,delay,faultline,1
+re1ob_checkoutservice_delay_4,RE1,Online Boutique,delay,biggest spike,1
+re1ob_checkoutservice_delay_4,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_checkoutservice_delay_5,RE1,Online Boutique,delay,faultline,1
+re1ob_checkoutservice_delay_5,RE1,Online Boutique,delay,biggest spike,1
+re1ob_checkoutservice_delay_5,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_checkoutservice_disk_1,RE1,Online Boutique,disk,faultline,1
+re1ob_checkoutservice_disk_1,RE1,Online Boutique,disk,biggest spike,1
+re1ob_checkoutservice_disk_1,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_checkoutservice_disk_2,RE1,Online Boutique,disk,faultline,1
+re1ob_checkoutservice_disk_2,RE1,Online Boutique,disk,biggest spike,2
+re1ob_checkoutservice_disk_2,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_checkoutservice_disk_3,RE1,Online Boutique,disk,faultline,1
+re1ob_checkoutservice_disk_3,RE1,Online Boutique,disk,biggest spike,1
+re1ob_checkoutservice_disk_3,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_checkoutservice_disk_4,RE1,Online Boutique,disk,faultline,1
+re1ob_checkoutservice_disk_4,RE1,Online Boutique,disk,biggest spike,1
+re1ob_checkoutservice_disk_4,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_checkoutservice_disk_5,RE1,Online Boutique,disk,faultline,1
+re1ob_checkoutservice_disk_5,RE1,Online Boutique,disk,biggest spike,3
+re1ob_checkoutservice_disk_5,RE1,Online Boutique,disk,"biggest spike, robust",4
+re1ob_checkoutservice_loss_1,RE1,Online Boutique,loss,faultline,1
+re1ob_checkoutservice_loss_1,RE1,Online Boutique,loss,biggest spike,4
+re1ob_checkoutservice_loss_1,RE1,Online Boutique,loss,"biggest spike, robust",7
+re1ob_checkoutservice_loss_2,RE1,Online Boutique,loss,faultline,1
+re1ob_checkoutservice_loss_2,RE1,Online Boutique,loss,biggest spike,4
+re1ob_checkoutservice_loss_2,RE1,Online Boutique,loss,"biggest spike, robust",7
+re1ob_checkoutservice_loss_3,RE1,Online Boutique,loss,faultline,1
+re1ob_checkoutservice_loss_3,RE1,Online Boutique,loss,biggest spike,4
+re1ob_checkoutservice_loss_3,RE1,Online Boutique,loss,"biggest spike, robust",5
+re1ob_checkoutservice_loss_4,RE1,Online Boutique,loss,faultline,1
+re1ob_checkoutservice_loss_4,RE1,Online Boutique,loss,biggest spike,4
+re1ob_checkoutservice_loss_4,RE1,Online Boutique,loss,"biggest spike, robust",4
+re1ob_checkoutservice_loss_5,RE1,Online Boutique,loss,faultline,1
+re1ob_checkoutservice_loss_5,RE1,Online Boutique,loss,biggest spike,5
+re1ob_checkoutservice_loss_5,RE1,Online Boutique,loss,"biggest spike, robust",8
+re1ob_checkoutservice_mem_1,RE1,Online Boutique,mem,faultline,1
+re1ob_checkoutservice_mem_1,RE1,Online Boutique,mem,biggest spike,2
+re1ob_checkoutservice_mem_1,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_checkoutservice_mem_2,RE1,Online Boutique,mem,faultline,1
+re1ob_checkoutservice_mem_2,RE1,Online Boutique,mem,biggest spike,2
+re1ob_checkoutservice_mem_2,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_checkoutservice_mem_3,RE1,Online Boutique,mem,faultline,1
+re1ob_checkoutservice_mem_3,RE1,Online Boutique,mem,biggest spike,1
+re1ob_checkoutservice_mem_3,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_checkoutservice_mem_4,RE1,Online Boutique,mem,faultline,1
+re1ob_checkoutservice_mem_4,RE1,Online Boutique,mem,biggest spike,1
+re1ob_checkoutservice_mem_4,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_checkoutservice_mem_5,RE1,Online Boutique,mem,faultline,1
+re1ob_checkoutservice_mem_5,RE1,Online Boutique,mem,biggest spike,1
+re1ob_checkoutservice_mem_5,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_currencyservice_cpu_1,RE1,Online Boutique,cpu,faultline,1
+re1ob_currencyservice_cpu_1,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_currencyservice_cpu_1,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_currencyservice_cpu_2,RE1,Online Boutique,cpu,faultline,1
+re1ob_currencyservice_cpu_2,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_currencyservice_cpu_2,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_currencyservice_cpu_3,RE1,Online Boutique,cpu,faultline,1
+re1ob_currencyservice_cpu_3,RE1,Online Boutique,cpu,biggest spike,2
+re1ob_currencyservice_cpu_3,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_currencyservice_cpu_4,RE1,Online Boutique,cpu,faultline,1
+re1ob_currencyservice_cpu_4,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_currencyservice_cpu_4,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_currencyservice_cpu_5,RE1,Online Boutique,cpu,faultline,1
+re1ob_currencyservice_cpu_5,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_currencyservice_cpu_5,RE1,Online Boutique,cpu,"biggest spike, robust",3
+re1ob_currencyservice_delay_1,RE1,Online Boutique,delay,faultline,1
+re1ob_currencyservice_delay_1,RE1,Online Boutique,delay,biggest spike,1
+re1ob_currencyservice_delay_1,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_currencyservice_delay_2,RE1,Online Boutique,delay,faultline,1
+re1ob_currencyservice_delay_2,RE1,Online Boutique,delay,biggest spike,2
+re1ob_currencyservice_delay_2,RE1,Online Boutique,delay,"biggest spike, robust",4
+re1ob_currencyservice_delay_3,RE1,Online Boutique,delay,faultline,1
+re1ob_currencyservice_delay_3,RE1,Online Boutique,delay,biggest spike,1
+re1ob_currencyservice_delay_3,RE1,Online Boutique,delay,"biggest spike, robust",4
+re1ob_currencyservice_delay_4,RE1,Online Boutique,delay,faultline,1
+re1ob_currencyservice_delay_4,RE1,Online Boutique,delay,biggest spike,2
+re1ob_currencyservice_delay_4,RE1,Online Boutique,delay,"biggest spike, robust",4
+re1ob_currencyservice_delay_5,RE1,Online Boutique,delay,faultline,1
+re1ob_currencyservice_delay_5,RE1,Online Boutique,delay,biggest spike,1
+re1ob_currencyservice_delay_5,RE1,Online Boutique,delay,"biggest spike, robust",2
+re1ob_currencyservice_disk_1,RE1,Online Boutique,disk,faultline,1
+re1ob_currencyservice_disk_1,RE1,Online Boutique,disk,biggest spike,1
+re1ob_currencyservice_disk_1,RE1,Online Boutique,disk,"biggest spike, robust",3
+re1ob_currencyservice_disk_2,RE1,Online Boutique,disk,faultline,1
+re1ob_currencyservice_disk_2,RE1,Online Boutique,disk,biggest spike,1
+re1ob_currencyservice_disk_2,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_currencyservice_disk_3,RE1,Online Boutique,disk,faultline,1
+re1ob_currencyservice_disk_3,RE1,Online Boutique,disk,biggest spike,1
+re1ob_currencyservice_disk_3,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_currencyservice_disk_4,RE1,Online Boutique,disk,faultline,1
+re1ob_currencyservice_disk_4,RE1,Online Boutique,disk,biggest spike,1
+re1ob_currencyservice_disk_4,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_currencyservice_disk_5,RE1,Online Boutique,disk,faultline,1
+re1ob_currencyservice_disk_5,RE1,Online Boutique,disk,biggest spike,1
+re1ob_currencyservice_disk_5,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_currencyservice_loss_1,RE1,Online Boutique,loss,faultline,2
+re1ob_currencyservice_loss_1,RE1,Online Boutique,loss,biggest spike,1
+re1ob_currencyservice_loss_1,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_currencyservice_loss_2,RE1,Online Boutique,loss,faultline,1
+re1ob_currencyservice_loss_2,RE1,Online Boutique,loss,biggest spike,2
+re1ob_currencyservice_loss_2,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_currencyservice_loss_3,RE1,Online Boutique,loss,faultline,1
+re1ob_currencyservice_loss_3,RE1,Online Boutique,loss,biggest spike,2
+re1ob_currencyservice_loss_3,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_currencyservice_loss_4,RE1,Online Boutique,loss,faultline,1
+re1ob_currencyservice_loss_4,RE1,Online Boutique,loss,biggest spike,1
+re1ob_currencyservice_loss_4,RE1,Online Boutique,loss,"biggest spike, robust",2
+re1ob_currencyservice_loss_5,RE1,Online Boutique,loss,faultline,1
+re1ob_currencyservice_loss_5,RE1,Online Boutique,loss,biggest spike,1
+re1ob_currencyservice_loss_5,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_currencyservice_mem_1,RE1,Online Boutique,mem,faultline,1
+re1ob_currencyservice_mem_1,RE1,Online Boutique,mem,biggest spike,1
+re1ob_currencyservice_mem_1,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_currencyservice_mem_2,RE1,Online Boutique,mem,faultline,1
+re1ob_currencyservice_mem_2,RE1,Online Boutique,mem,biggest spike,1
+re1ob_currencyservice_mem_2,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_currencyservice_mem_3,RE1,Online Boutique,mem,faultline,1
+re1ob_currencyservice_mem_3,RE1,Online Boutique,mem,biggest spike,1
+re1ob_currencyservice_mem_3,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_currencyservice_mem_4,RE1,Online Boutique,mem,faultline,1
+re1ob_currencyservice_mem_4,RE1,Online Boutique,mem,biggest spike,1
+re1ob_currencyservice_mem_4,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_currencyservice_mem_5,RE1,Online Boutique,mem,faultline,1
+re1ob_currencyservice_mem_5,RE1,Online Boutique,mem,biggest spike,1
+re1ob_currencyservice_mem_5,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_productcatalogservice_cpu_1,RE1,Online Boutique,cpu,faultline,1
+re1ob_productcatalogservice_cpu_1,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_productcatalogservice_cpu_1,RE1,Online Boutique,cpu,"biggest spike, robust",1
+re1ob_productcatalogservice_cpu_2,RE1,Online Boutique,cpu,faultline,1
+re1ob_productcatalogservice_cpu_2,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_productcatalogservice_cpu_2,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_productcatalogservice_cpu_3,RE1,Online Boutique,cpu,faultline,1
+re1ob_productcatalogservice_cpu_3,RE1,Online Boutique,cpu,biggest spike,2
+re1ob_productcatalogservice_cpu_3,RE1,Online Boutique,cpu,"biggest spike, robust",1
+re1ob_productcatalogservice_cpu_4,RE1,Online Boutique,cpu,faultline,1
+re1ob_productcatalogservice_cpu_4,RE1,Online Boutique,cpu,biggest spike,4
+re1ob_productcatalogservice_cpu_4,RE1,Online Boutique,cpu,"biggest spike, robust",4
+re1ob_productcatalogservice_cpu_5,RE1,Online Boutique,cpu,faultline,1
+re1ob_productcatalogservice_cpu_5,RE1,Online Boutique,cpu,biggest spike,1
+re1ob_productcatalogservice_cpu_5,RE1,Online Boutique,cpu,"biggest spike, robust",2
+re1ob_productcatalogservice_delay_1,RE1,Online Boutique,delay,faultline,1
+re1ob_productcatalogservice_delay_1,RE1,Online Boutique,delay,biggest spike,1
+re1ob_productcatalogservice_delay_1,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_productcatalogservice_delay_2,RE1,Online Boutique,delay,faultline,1
+re1ob_productcatalogservice_delay_2,RE1,Online Boutique,delay,biggest spike,1
+re1ob_productcatalogservice_delay_2,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_productcatalogservice_delay_3,RE1,Online Boutique,delay,faultline,1
+re1ob_productcatalogservice_delay_3,RE1,Online Boutique,delay,biggest spike,1
+re1ob_productcatalogservice_delay_3,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_productcatalogservice_delay_4,RE1,Online Boutique,delay,faultline,1
+re1ob_productcatalogservice_delay_4,RE1,Online Boutique,delay,biggest spike,1
+re1ob_productcatalogservice_delay_4,RE1,Online Boutique,delay,"biggest spike, robust",1
+re1ob_productcatalogservice_delay_5,RE1,Online Boutique,delay,faultline,1
+re1ob_productcatalogservice_delay_5,RE1,Online Boutique,delay,biggest spike,2
+re1ob_productcatalogservice_delay_5,RE1,Online Boutique,delay,"biggest spike, robust",3
+re1ob_productcatalogservice_disk_1,RE1,Online Boutique,disk,faultline,1
+re1ob_productcatalogservice_disk_1,RE1,Online Boutique,disk,biggest spike,4
+re1ob_productcatalogservice_disk_1,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_productcatalogservice_disk_2,RE1,Online Boutique,disk,faultline,1
+re1ob_productcatalogservice_disk_2,RE1,Online Boutique,disk,biggest spike,2
+re1ob_productcatalogservice_disk_2,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_productcatalogservice_disk_3,RE1,Online Boutique,disk,faultline,1
+re1ob_productcatalogservice_disk_3,RE1,Online Boutique,disk,biggest spike,1
+re1ob_productcatalogservice_disk_3,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_productcatalogservice_disk_4,RE1,Online Boutique,disk,faultline,1
+re1ob_productcatalogservice_disk_4,RE1,Online Boutique,disk,biggest spike,1
+re1ob_productcatalogservice_disk_4,RE1,Online Boutique,disk,"biggest spike, robust",2
+re1ob_productcatalogservice_disk_5,RE1,Online Boutique,disk,faultline,1
+re1ob_productcatalogservice_disk_5,RE1,Online Boutique,disk,biggest spike,1
+re1ob_productcatalogservice_disk_5,RE1,Online Boutique,disk,"biggest spike, robust",1
+re1ob_productcatalogservice_loss_1,RE1,Online Boutique,loss,faultline,4
+re1ob_productcatalogservice_loss_1,RE1,Online Boutique,loss,biggest spike,3
+re1ob_productcatalogservice_loss_1,RE1,Online Boutique,loss,"biggest spike, robust",6
+re1ob_productcatalogservice_loss_2,RE1,Online Boutique,loss,faultline,5
+re1ob_productcatalogservice_loss_2,RE1,Online Boutique,loss,biggest spike,7
+re1ob_productcatalogservice_loss_2,RE1,Online Boutique,loss,"biggest spike, robust",7
+re1ob_productcatalogservice_loss_3,RE1,Online Boutique,loss,faultline,5
+re1ob_productcatalogservice_loss_3,RE1,Online Boutique,loss,biggest spike,5
+re1ob_productcatalogservice_loss_3,RE1,Online Boutique,loss,"biggest spike, robust",5
+re1ob_productcatalogservice_loss_4,RE1,Online Boutique,loss,faultline,5
+re1ob_productcatalogservice_loss_4,RE1,Online Boutique,loss,biggest spike,3
+re1ob_productcatalogservice_loss_4,RE1,Online Boutique,loss,"biggest spike, robust",3
+re1ob_productcatalogservice_loss_5,RE1,Online Boutique,loss,faultline,5
+re1ob_productcatalogservice_loss_5,RE1,Online Boutique,loss,biggest spike,6
+re1ob_productcatalogservice_loss_5,RE1,Online Boutique,loss,"biggest spike, robust",6
+re1ob_productcatalogservice_mem_1,RE1,Online Boutique,mem,faultline,1
+re1ob_productcatalogservice_mem_1,RE1,Online Boutique,mem,biggest spike,1
+re1ob_productcatalogservice_mem_1,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_productcatalogservice_mem_2,RE1,Online Boutique,mem,faultline,1
+re1ob_productcatalogservice_mem_2,RE1,Online Boutique,mem,biggest spike,1
+re1ob_productcatalogservice_mem_2,RE1,Online Boutique,mem,"biggest spike, robust",1
+re1ob_productcatalogservice_mem_3,RE1,Online Boutique,mem,faultline,1
+re1ob_productcatalogservice_mem_3,RE1,Online Boutique,mem,biggest spike,1
+re1ob_productcatalogservice_mem_3,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_productcatalogservice_mem_4,RE1,Online Boutique,mem,faultline,1
+re1ob_productcatalogservice_mem_4,RE1,Online Boutique,mem,biggest spike,1
+re1ob_productcatalogservice_mem_4,RE1,Online Boutique,mem,"biggest spike, robust",2
+re1ob_productcatalogservice_mem_5,RE1,Online Boutique,mem,faultline,1
+re1ob_productcatalogservice_mem_5,RE1,Online Boutique,mem,biggest spike,1
+re1ob_productcatalogservice_mem_5,RE1,Online Boutique,mem,"biggest spike, robust",4
+re1ss_carts_cpu_1,RE1,Sock Shop,cpu,faultline,1
+re1ss_carts_cpu_1,RE1,Sock Shop,cpu,biggest spike,2
+re1ss_carts_cpu_1,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_carts_cpu_2,RE1,Sock Shop,cpu,faultline,1
+re1ss_carts_cpu_2,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_carts_cpu_2,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_carts_cpu_3,RE1,Sock Shop,cpu,faultline,1
+re1ss_carts_cpu_3,RE1,Sock Shop,cpu,biggest spike,2
+re1ss_carts_cpu_3,RE1,Sock Shop,cpu,"biggest spike, robust",3
+re1ss_carts_cpu_4,RE1,Sock Shop,cpu,faultline,1
+re1ss_carts_cpu_4,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_carts_cpu_4,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_carts_cpu_5,RE1,Sock Shop,cpu,faultline,1
+re1ss_carts_cpu_5,RE1,Sock Shop,cpu,biggest spike,2
+re1ss_carts_cpu_5,RE1,Sock Shop,cpu,"biggest spike, robust",3
+re1ss_carts_delay_1,RE1,Sock Shop,delay,faultline,1
+re1ss_carts_delay_1,RE1,Sock Shop,delay,biggest spike,2
+re1ss_carts_delay_1,RE1,Sock Shop,delay,"biggest spike, robust",4
+re1ss_carts_delay_2,RE1,Sock Shop,delay,faultline,1
+re1ss_carts_delay_2,RE1,Sock Shop,delay,biggest spike,1
+re1ss_carts_delay_2,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_carts_delay_3,RE1,Sock Shop,delay,faultline,1
+re1ss_carts_delay_3,RE1,Sock Shop,delay,biggest spike,2
+re1ss_carts_delay_3,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_carts_delay_4,RE1,Sock Shop,delay,faultline,1
+re1ss_carts_delay_4,RE1,Sock Shop,delay,biggest spike,1
+re1ss_carts_delay_4,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_carts_delay_5,RE1,Sock Shop,delay,faultline,1
+re1ss_carts_delay_5,RE1,Sock Shop,delay,biggest spike,3
+re1ss_carts_delay_5,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_carts_disk_1,RE1,Sock Shop,disk,faultline,1
+re1ss_carts_disk_1,RE1,Sock Shop,disk,biggest spike,1
+re1ss_carts_disk_1,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_carts_disk_2,RE1,Sock Shop,disk,faultline,1
+re1ss_carts_disk_2,RE1,Sock Shop,disk,biggest spike,1
+re1ss_carts_disk_2,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_carts_disk_3,RE1,Sock Shop,disk,faultline,1
+re1ss_carts_disk_3,RE1,Sock Shop,disk,biggest spike,1
+re1ss_carts_disk_3,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_carts_disk_4,RE1,Sock Shop,disk,faultline,1
+re1ss_carts_disk_4,RE1,Sock Shop,disk,biggest spike,1
+re1ss_carts_disk_4,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_carts_disk_5,RE1,Sock Shop,disk,faultline,1
+re1ss_carts_disk_5,RE1,Sock Shop,disk,biggest spike,2
+re1ss_carts_disk_5,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_carts_loss_1,RE1,Sock Shop,loss,faultline,1
+re1ss_carts_loss_1,RE1,Sock Shop,loss,biggest spike,1
+re1ss_carts_loss_1,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_carts_loss_2,RE1,Sock Shop,loss,faultline,1
+re1ss_carts_loss_2,RE1,Sock Shop,loss,biggest spike,1
+re1ss_carts_loss_2,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_carts_loss_3,RE1,Sock Shop,loss,faultline,1
+re1ss_carts_loss_3,RE1,Sock Shop,loss,biggest spike,3
+re1ss_carts_loss_3,RE1,Sock Shop,loss,"biggest spike, robust",4
+re1ss_carts_loss_4,RE1,Sock Shop,loss,faultline,1
+re1ss_carts_loss_4,RE1,Sock Shop,loss,biggest spike,1
+re1ss_carts_loss_4,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_carts_loss_5,RE1,Sock Shop,loss,faultline,1
+re1ss_carts_loss_5,RE1,Sock Shop,loss,biggest spike,3
+re1ss_carts_loss_5,RE1,Sock Shop,loss,"biggest spike, robust",3
+re1ss_carts_mem_1,RE1,Sock Shop,mem,faultline,1
+re1ss_carts_mem_1,RE1,Sock Shop,mem,biggest spike,2
+re1ss_carts_mem_1,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_carts_mem_2,RE1,Sock Shop,mem,faultline,1
+re1ss_carts_mem_2,RE1,Sock Shop,mem,biggest spike,1
+re1ss_carts_mem_2,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_carts_mem_3,RE1,Sock Shop,mem,faultline,1
+re1ss_carts_mem_3,RE1,Sock Shop,mem,biggest spike,2
+re1ss_carts_mem_3,RE1,Sock Shop,mem,"biggest spike, robust",4
+re1ss_carts_mem_4,RE1,Sock Shop,mem,faultline,1
+re1ss_carts_mem_4,RE1,Sock Shop,mem,biggest spike,1
+re1ss_carts_mem_4,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_carts_mem_5,RE1,Sock Shop,mem,faultline,1
+re1ss_carts_mem_5,RE1,Sock Shop,mem,biggest spike,3
+re1ss_carts_mem_5,RE1,Sock Shop,mem,"biggest spike, robust",4
+re1ss_catalogue_cpu_1,RE1,Sock Shop,cpu,faultline,1
+re1ss_catalogue_cpu_1,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_catalogue_cpu_1,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_catalogue_cpu_2,RE1,Sock Shop,cpu,faultline,1
+re1ss_catalogue_cpu_2,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_catalogue_cpu_2,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_catalogue_cpu_3,RE1,Sock Shop,cpu,faultline,1
+re1ss_catalogue_cpu_3,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_catalogue_cpu_3,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_catalogue_cpu_4,RE1,Sock Shop,cpu,faultline,1
+re1ss_catalogue_cpu_4,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_catalogue_cpu_4,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_catalogue_cpu_5,RE1,Sock Shop,cpu,faultline,1
+re1ss_catalogue_cpu_5,RE1,Sock Shop,cpu,biggest spike,2
+re1ss_catalogue_cpu_5,RE1,Sock Shop,cpu,"biggest spike, robust",3
+re1ss_catalogue_delay_1,RE1,Sock Shop,delay,faultline,1
+re1ss_catalogue_delay_1,RE1,Sock Shop,delay,biggest spike,2
+re1ss_catalogue_delay_1,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_catalogue_delay_2,RE1,Sock Shop,delay,faultline,1
+re1ss_catalogue_delay_2,RE1,Sock Shop,delay,biggest spike,2
+re1ss_catalogue_delay_2,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_catalogue_delay_3,RE1,Sock Shop,delay,faultline,1
+re1ss_catalogue_delay_3,RE1,Sock Shop,delay,biggest spike,2
+re1ss_catalogue_delay_3,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_catalogue_delay_4,RE1,Sock Shop,delay,faultline,1
+re1ss_catalogue_delay_4,RE1,Sock Shop,delay,biggest spike,1
+re1ss_catalogue_delay_4,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_catalogue_delay_5,RE1,Sock Shop,delay,faultline,1
+re1ss_catalogue_delay_5,RE1,Sock Shop,delay,biggest spike,1
+re1ss_catalogue_delay_5,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_catalogue_disk_1,RE1,Sock Shop,disk,faultline,1
+re1ss_catalogue_disk_1,RE1,Sock Shop,disk,biggest spike,1
+re1ss_catalogue_disk_1,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_catalogue_disk_2,RE1,Sock Shop,disk,faultline,1
+re1ss_catalogue_disk_2,RE1,Sock Shop,disk,biggest spike,1
+re1ss_catalogue_disk_2,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_catalogue_disk_3,RE1,Sock Shop,disk,faultline,1
+re1ss_catalogue_disk_3,RE1,Sock Shop,disk,biggest spike,1
+re1ss_catalogue_disk_3,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_catalogue_disk_4,RE1,Sock Shop,disk,faultline,1
+re1ss_catalogue_disk_4,RE1,Sock Shop,disk,biggest spike,1
+re1ss_catalogue_disk_4,RE1,Sock Shop,disk,"biggest spike, robust",5
+re1ss_catalogue_disk_5,RE1,Sock Shop,disk,faultline,1
+re1ss_catalogue_disk_5,RE1,Sock Shop,disk,biggest spike,1
+re1ss_catalogue_disk_5,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_catalogue_loss_1,RE1,Sock Shop,loss,faultline,1
+re1ss_catalogue_loss_1,RE1,Sock Shop,loss,biggest spike,2
+re1ss_catalogue_loss_1,RE1,Sock Shop,loss,"biggest spike, robust",3
+re1ss_catalogue_loss_2,RE1,Sock Shop,loss,faultline,1
+re1ss_catalogue_loss_2,RE1,Sock Shop,loss,biggest spike,1
+re1ss_catalogue_loss_2,RE1,Sock Shop,loss,"biggest spike, robust",1
+re1ss_catalogue_loss_3,RE1,Sock Shop,loss,faultline,1
+re1ss_catalogue_loss_3,RE1,Sock Shop,loss,biggest spike,2
+re1ss_catalogue_loss_3,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_catalogue_loss_4,RE1,Sock Shop,loss,faultline,1
+re1ss_catalogue_loss_4,RE1,Sock Shop,loss,biggest spike,1
+re1ss_catalogue_loss_4,RE1,Sock Shop,loss,"biggest spike, robust",1
+re1ss_catalogue_loss_5,RE1,Sock Shop,loss,faultline,1
+re1ss_catalogue_loss_5,RE1,Sock Shop,loss,biggest spike,2
+re1ss_catalogue_loss_5,RE1,Sock Shop,loss,"biggest spike, robust",3
+re1ss_catalogue_mem_1,RE1,Sock Shop,mem,faultline,1
+re1ss_catalogue_mem_1,RE1,Sock Shop,mem,biggest spike,2
+re1ss_catalogue_mem_1,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_catalogue_mem_2,RE1,Sock Shop,mem,faultline,1
+re1ss_catalogue_mem_2,RE1,Sock Shop,mem,biggest spike,1
+re1ss_catalogue_mem_2,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_catalogue_mem_3,RE1,Sock Shop,mem,faultline,1
+re1ss_catalogue_mem_3,RE1,Sock Shop,mem,biggest spike,2
+re1ss_catalogue_mem_3,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_catalogue_mem_4,RE1,Sock Shop,mem,faultline,1
+re1ss_catalogue_mem_4,RE1,Sock Shop,mem,biggest spike,1
+re1ss_catalogue_mem_4,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_catalogue_mem_5,RE1,Sock Shop,mem,faultline,1
+re1ss_catalogue_mem_5,RE1,Sock Shop,mem,biggest spike,2
+re1ss_catalogue_mem_5,RE1,Sock Shop,mem,"biggest spike, robust",3
+re1ss_orders_cpu_1,RE1,Sock Shop,cpu,faultline,1
+re1ss_orders_cpu_1,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_orders_cpu_1,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_orders_cpu_2,RE1,Sock Shop,cpu,faultline,1
+re1ss_orders_cpu_2,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_orders_cpu_2,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_orders_cpu_3,RE1,Sock Shop,cpu,faultline,1
+re1ss_orders_cpu_3,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_orders_cpu_3,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_orders_cpu_4,RE1,Sock Shop,cpu,faultline,1
+re1ss_orders_cpu_4,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_orders_cpu_4,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_orders_cpu_5,RE1,Sock Shop,cpu,faultline,1
+re1ss_orders_cpu_5,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_orders_cpu_5,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_orders_delay_1,RE1,Sock Shop,delay,faultline,1
+re1ss_orders_delay_1,RE1,Sock Shop,delay,biggest spike,1
+re1ss_orders_delay_1,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_orders_delay_2,RE1,Sock Shop,delay,faultline,1
+re1ss_orders_delay_2,RE1,Sock Shop,delay,biggest spike,1
+re1ss_orders_delay_2,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_orders_delay_3,RE1,Sock Shop,delay,faultline,1
+re1ss_orders_delay_3,RE1,Sock Shop,delay,biggest spike,1
+re1ss_orders_delay_3,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_orders_delay_4,RE1,Sock Shop,delay,faultline,1
+re1ss_orders_delay_4,RE1,Sock Shop,delay,biggest spike,1
+re1ss_orders_delay_4,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_orders_delay_5,RE1,Sock Shop,delay,faultline,1
+re1ss_orders_delay_5,RE1,Sock Shop,delay,biggest spike,1
+re1ss_orders_delay_5,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_orders_disk_1,RE1,Sock Shop,disk,faultline,1
+re1ss_orders_disk_1,RE1,Sock Shop,disk,biggest spike,2
+re1ss_orders_disk_1,RE1,Sock Shop,disk,"biggest spike, robust",3
+re1ss_orders_disk_2,RE1,Sock Shop,disk,faultline,1
+re1ss_orders_disk_2,RE1,Sock Shop,disk,biggest spike,2
+re1ss_orders_disk_2,RE1,Sock Shop,disk,"biggest spike, robust",3
+re1ss_orders_disk_3,RE1,Sock Shop,disk,faultline,1
+re1ss_orders_disk_3,RE1,Sock Shop,disk,biggest spike,1
+re1ss_orders_disk_3,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_orders_disk_4,RE1,Sock Shop,disk,faultline,1
+re1ss_orders_disk_4,RE1,Sock Shop,disk,biggest spike,3
+re1ss_orders_disk_4,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_orders_disk_5,RE1,Sock Shop,disk,faultline,1
+re1ss_orders_disk_5,RE1,Sock Shop,disk,biggest spike,3
+re1ss_orders_disk_5,RE1,Sock Shop,disk,"biggest spike, robust",3
+re1ss_orders_loss_1,RE1,Sock Shop,loss,faultline,1
+re1ss_orders_loss_1,RE1,Sock Shop,loss,biggest spike,1
+re1ss_orders_loss_1,RE1,Sock Shop,loss,"biggest spike, robust",3
+re1ss_orders_loss_2,RE1,Sock Shop,loss,faultline,1
+re1ss_orders_loss_2,RE1,Sock Shop,loss,biggest spike,4
+re1ss_orders_loss_2,RE1,Sock Shop,loss,"biggest spike, robust",4
+re1ss_orders_loss_3,RE1,Sock Shop,loss,faultline,1
+re1ss_orders_loss_3,RE1,Sock Shop,loss,biggest spike,2
+re1ss_orders_loss_3,RE1,Sock Shop,loss,"biggest spike, robust",3
+re1ss_orders_loss_4,RE1,Sock Shop,loss,faultline,1
+re1ss_orders_loss_4,RE1,Sock Shop,loss,biggest spike,2
+re1ss_orders_loss_4,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_orders_loss_5,RE1,Sock Shop,loss,faultline,1
+re1ss_orders_loss_5,RE1,Sock Shop,loss,biggest spike,3
+re1ss_orders_loss_5,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_orders_mem_1,RE1,Sock Shop,mem,faultline,1
+re1ss_orders_mem_1,RE1,Sock Shop,mem,biggest spike,1
+re1ss_orders_mem_1,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_orders_mem_2,RE1,Sock Shop,mem,faultline,1
+re1ss_orders_mem_2,RE1,Sock Shop,mem,biggest spike,2
+re1ss_orders_mem_2,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_orders_mem_3,RE1,Sock Shop,mem,faultline,1
+re1ss_orders_mem_3,RE1,Sock Shop,mem,biggest spike,1
+re1ss_orders_mem_3,RE1,Sock Shop,mem,"biggest spike, robust",3
+re1ss_orders_mem_4,RE1,Sock Shop,mem,faultline,1
+re1ss_orders_mem_4,RE1,Sock Shop,mem,biggest spike,1
+re1ss_orders_mem_4,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_orders_mem_5,RE1,Sock Shop,mem,faultline,1
+re1ss_orders_mem_5,RE1,Sock Shop,mem,biggest spike,1
+re1ss_orders_mem_5,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_payment_cpu_1,RE1,Sock Shop,cpu,faultline,1
+re1ss_payment_cpu_1,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_payment_cpu_1,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_payment_cpu_2,RE1,Sock Shop,cpu,faultline,1
+re1ss_payment_cpu_2,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_payment_cpu_2,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_payment_cpu_3,RE1,Sock Shop,cpu,faultline,1
+re1ss_payment_cpu_3,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_payment_cpu_3,RE1,Sock Shop,cpu,"biggest spike, robust",3
+re1ss_payment_cpu_4,RE1,Sock Shop,cpu,faultline,1
+re1ss_payment_cpu_4,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_payment_cpu_4,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_payment_cpu_5,RE1,Sock Shop,cpu,faultline,1
+re1ss_payment_cpu_5,RE1,Sock Shop,cpu,biggest spike,4
+re1ss_payment_cpu_5,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_payment_delay_1,RE1,Sock Shop,delay,faultline,1
+re1ss_payment_delay_1,RE1,Sock Shop,delay,biggest spike,1
+re1ss_payment_delay_1,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_payment_delay_2,RE1,Sock Shop,delay,faultline,1
+re1ss_payment_delay_2,RE1,Sock Shop,delay,biggest spike,1
+re1ss_payment_delay_2,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_payment_delay_3,RE1,Sock Shop,delay,faultline,2
+re1ss_payment_delay_3,RE1,Sock Shop,delay,biggest spike,3
+re1ss_payment_delay_3,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_payment_delay_4,RE1,Sock Shop,delay,faultline,1
+re1ss_payment_delay_4,RE1,Sock Shop,delay,biggest spike,1
+re1ss_payment_delay_4,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_payment_delay_5,RE1,Sock Shop,delay,faultline,2
+re1ss_payment_delay_5,RE1,Sock Shop,delay,biggest spike,3
+re1ss_payment_delay_5,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_payment_disk_1,RE1,Sock Shop,disk,faultline,1
+re1ss_payment_disk_1,RE1,Sock Shop,disk,biggest spike,1
+re1ss_payment_disk_1,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_payment_disk_2,RE1,Sock Shop,disk,faultline,1
+re1ss_payment_disk_2,RE1,Sock Shop,disk,biggest spike,1
+re1ss_payment_disk_2,RE1,Sock Shop,disk,"biggest spike, robust",3
+re1ss_payment_disk_3,RE1,Sock Shop,disk,faultline,2
+re1ss_payment_disk_3,RE1,Sock Shop,disk,biggest spike,1
+re1ss_payment_disk_3,RE1,Sock Shop,disk,"biggest spike, robust",3
+re1ss_payment_disk_4,RE1,Sock Shop,disk,faultline,1
+re1ss_payment_disk_4,RE1,Sock Shop,disk,biggest spike,2
+re1ss_payment_disk_4,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_payment_disk_5,RE1,Sock Shop,disk,faultline,1
+re1ss_payment_disk_5,RE1,Sock Shop,disk,biggest spike,1
+re1ss_payment_disk_5,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_payment_loss_1,RE1,Sock Shop,loss,faultline,3
+re1ss_payment_loss_1,RE1,Sock Shop,loss,biggest spike,3
+re1ss_payment_loss_1,RE1,Sock Shop,loss,"biggest spike, robust",5
+re1ss_payment_loss_2,RE1,Sock Shop,loss,faultline,3
+re1ss_payment_loss_2,RE1,Sock Shop,loss,biggest spike,2
+re1ss_payment_loss_2,RE1,Sock Shop,loss,"biggest spike, robust",4
+re1ss_payment_loss_3,RE1,Sock Shop,loss,faultline,3
+re1ss_payment_loss_3,RE1,Sock Shop,loss,biggest spike,1
+re1ss_payment_loss_3,RE1,Sock Shop,loss,"biggest spike, robust",1
+re1ss_payment_loss_4,RE1,Sock Shop,loss,faultline,2
+re1ss_payment_loss_4,RE1,Sock Shop,loss,biggest spike,5
+re1ss_payment_loss_4,RE1,Sock Shop,loss,"biggest spike, robust",4
+re1ss_payment_loss_5,RE1,Sock Shop,loss,faultline,3
+re1ss_payment_loss_5,RE1,Sock Shop,loss,biggest spike,3
+re1ss_payment_loss_5,RE1,Sock Shop,loss,"biggest spike, robust",5
+re1ss_payment_mem_1,RE1,Sock Shop,mem,faultline,1
+re1ss_payment_mem_1,RE1,Sock Shop,mem,biggest spike,1
+re1ss_payment_mem_1,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_payment_mem_2,RE1,Sock Shop,mem,faultline,1
+re1ss_payment_mem_2,RE1,Sock Shop,mem,biggest spike,1
+re1ss_payment_mem_2,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_payment_mem_3,RE1,Sock Shop,mem,faultline,1
+re1ss_payment_mem_3,RE1,Sock Shop,mem,biggest spike,1
+re1ss_payment_mem_3,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_payment_mem_4,RE1,Sock Shop,mem,faultline,1
+re1ss_payment_mem_4,RE1,Sock Shop,mem,biggest spike,1
+re1ss_payment_mem_4,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_payment_mem_5,RE1,Sock Shop,mem,faultline,1
+re1ss_payment_mem_5,RE1,Sock Shop,mem,biggest spike,1
+re1ss_payment_mem_5,RE1,Sock Shop,mem,"biggest spike, robust",1
+re1ss_user_cpu_1,RE1,Sock Shop,cpu,faultline,1
+re1ss_user_cpu_1,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_user_cpu_1,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_user_cpu_2,RE1,Sock Shop,cpu,faultline,1
+re1ss_user_cpu_2,RE1,Sock Shop,cpu,biggest spike,2
+re1ss_user_cpu_2,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_user_cpu_3,RE1,Sock Shop,cpu,faultline,1
+re1ss_user_cpu_3,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_user_cpu_3,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_user_cpu_4,RE1,Sock Shop,cpu,faultline,1
+re1ss_user_cpu_4,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_user_cpu_4,RE1,Sock Shop,cpu,"biggest spike, robust",2
+re1ss_user_cpu_5,RE1,Sock Shop,cpu,faultline,1
+re1ss_user_cpu_5,RE1,Sock Shop,cpu,biggest spike,1
+re1ss_user_cpu_5,RE1,Sock Shop,cpu,"biggest spike, robust",1
+re1ss_user_delay_1,RE1,Sock Shop,delay,faultline,1
+re1ss_user_delay_1,RE1,Sock Shop,delay,biggest spike,1
+re1ss_user_delay_1,RE1,Sock Shop,delay,"biggest spike, robust",2
+re1ss_user_delay_2,RE1,Sock Shop,delay,faultline,1
+re1ss_user_delay_2,RE1,Sock Shop,delay,biggest spike,1
+re1ss_user_delay_2,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_user_delay_3,RE1,Sock Shop,delay,faultline,1
+re1ss_user_delay_3,RE1,Sock Shop,delay,biggest spike,1
+re1ss_user_delay_3,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_user_delay_4,RE1,Sock Shop,delay,faultline,1
+re1ss_user_delay_4,RE1,Sock Shop,delay,biggest spike,1
+re1ss_user_delay_4,RE1,Sock Shop,delay,"biggest spike, robust",1
+re1ss_user_delay_5,RE1,Sock Shop,delay,faultline,1
+re1ss_user_delay_5,RE1,Sock Shop,delay,biggest spike,1
+re1ss_user_delay_5,RE1,Sock Shop,delay,"biggest spike, robust",3
+re1ss_user_disk_1,RE1,Sock Shop,disk,faultline,1
+re1ss_user_disk_1,RE1,Sock Shop,disk,biggest spike,1
+re1ss_user_disk_1,RE1,Sock Shop,disk,"biggest spike, robust",1
+re1ss_user_disk_2,RE1,Sock Shop,disk,faultline,1
+re1ss_user_disk_2,RE1,Sock Shop,disk,biggest spike,1
+re1ss_user_disk_2,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_user_disk_3,RE1,Sock Shop,disk,faultline,1
+re1ss_user_disk_3,RE1,Sock Shop,disk,biggest spike,1
+re1ss_user_disk_3,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_user_disk_4,RE1,Sock Shop,disk,faultline,1
+re1ss_user_disk_4,RE1,Sock Shop,disk,biggest spike,2
+re1ss_user_disk_4,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_user_disk_5,RE1,Sock Shop,disk,faultline,1
+re1ss_user_disk_5,RE1,Sock Shop,disk,biggest spike,1
+re1ss_user_disk_5,RE1,Sock Shop,disk,"biggest spike, robust",2
+re1ss_user_loss_1,RE1,Sock Shop,loss,faultline,1
+re1ss_user_loss_1,RE1,Sock Shop,loss,biggest spike,2
+re1ss_user_loss_1,RE1,Sock Shop,loss,"biggest spike, robust",1
+re1ss_user_loss_2,RE1,Sock Shop,loss,faultline,1
+re1ss_user_loss_2,RE1,Sock Shop,loss,biggest spike,1
+re1ss_user_loss_2,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_user_loss_3,RE1,Sock Shop,loss,faultline,2
+re1ss_user_loss_3,RE1,Sock Shop,loss,biggest spike,3
+re1ss_user_loss_3,RE1,Sock Shop,loss,"biggest spike, robust",1
+re1ss_user_loss_4,RE1,Sock Shop,loss,faultline,1
+re1ss_user_loss_4,RE1,Sock Shop,loss,biggest spike,1
+re1ss_user_loss_4,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_user_loss_5,RE1,Sock Shop,loss,faultline,1
+re1ss_user_loss_5,RE1,Sock Shop,loss,biggest spike,1
+re1ss_user_loss_5,RE1,Sock Shop,loss,"biggest spike, robust",2
+re1ss_user_mem_1,RE1,Sock Shop,mem,faultline,1
+re1ss_user_mem_1,RE1,Sock Shop,mem,biggest spike,1
+re1ss_user_mem_1,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_user_mem_2,RE1,Sock Shop,mem,faultline,1
+re1ss_user_mem_2,RE1,Sock Shop,mem,biggest spike,2
+re1ss_user_mem_2,RE1,Sock Shop,mem,"biggest spike, robust",3
+re1ss_user_mem_3,RE1,Sock Shop,mem,faultline,1
+re1ss_user_mem_3,RE1,Sock Shop,mem,biggest spike,1
+re1ss_user_mem_3,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1ss_user_mem_4,RE1,Sock Shop,mem,faultline,1
+re1ss_user_mem_4,RE1,Sock Shop,mem,biggest spike,1
+re1ss_user_mem_4,RE1,Sock Shop,mem,"biggest spike, robust",3
+re1ss_user_mem_5,RE1,Sock Shop,mem,faultline,1
+re1ss_user_mem_5,RE1,Sock Shop,mem,biggest spike,7
+re1ss_user_mem_5,RE1,Sock Shop,mem,"biggest spike, robust",2
+re1tt_ts-auth-service_cpu_1,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-auth-service_cpu_1,RE1,Train Ticket,cpu,biggest spike,3
+re1tt_ts-auth-service_cpu_1,RE1,Train Ticket,cpu,"biggest spike, robust",5
+re1tt_ts-auth-service_cpu_2,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-auth-service_cpu_2,RE1,Train Ticket,cpu,biggest spike,3
+re1tt_ts-auth-service_cpu_2,RE1,Train Ticket,cpu,"biggest spike, robust",6
+re1tt_ts-auth-service_cpu_3,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-auth-service_cpu_3,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-auth-service_cpu_3,RE1,Train Ticket,cpu,"biggest spike, robust",5
+re1tt_ts-auth-service_cpu_4,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-auth-service_cpu_4,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-auth-service_cpu_4,RE1,Train Ticket,cpu,"biggest spike, robust",8
+re1tt_ts-auth-service_cpu_5,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-auth-service_cpu_5,RE1,Train Ticket,cpu,biggest spike,3
+re1tt_ts-auth-service_cpu_5,RE1,Train Ticket,cpu,"biggest spike, robust",11
+re1tt_ts-auth-service_delay_1,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-auth-service_delay_1,RE1,Train Ticket,delay,biggest spike,5
+re1tt_ts-auth-service_delay_1,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-auth-service_delay_2,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-auth-service_delay_2,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-auth-service_delay_2,RE1,Train Ticket,delay,"biggest spike, robust",4
+re1tt_ts-auth-service_delay_3,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-auth-service_delay_3,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-auth-service_delay_3,RE1,Train Ticket,delay,"biggest spike, robust",8
+re1tt_ts-auth-service_delay_4,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-auth-service_delay_4,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-auth-service_delay_4,RE1,Train Ticket,delay,"biggest spike, robust",1
+re1tt_ts-auth-service_delay_5,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-auth-service_delay_5,RE1,Train Ticket,delay,biggest spike,6
+re1tt_ts-auth-service_delay_5,RE1,Train Ticket,delay,"biggest spike, robust",12
+re1tt_ts-auth-service_disk_1,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-auth-service_disk_1,RE1,Train Ticket,disk,biggest spike,2
+re1tt_ts-auth-service_disk_1,RE1,Train Ticket,disk,"biggest spike, robust",8
+re1tt_ts-auth-service_disk_2,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-auth-service_disk_2,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-auth-service_disk_2,RE1,Train Ticket,disk,"biggest spike, robust",10
+re1tt_ts-auth-service_disk_3,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-auth-service_disk_3,RE1,Train Ticket,disk,biggest spike,2
+re1tt_ts-auth-service_disk_3,RE1,Train Ticket,disk,"biggest spike, robust",2
+re1tt_ts-auth-service_disk_4,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-auth-service_disk_4,RE1,Train Ticket,disk,biggest spike,4
+re1tt_ts-auth-service_disk_4,RE1,Train Ticket,disk,"biggest spike, robust",14
+re1tt_ts-auth-service_disk_5,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-auth-service_disk_5,RE1,Train Ticket,disk,biggest spike,2
+re1tt_ts-auth-service_disk_5,RE1,Train Ticket,disk,"biggest spike, robust",5
+re1tt_ts-auth-service_loss_1,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-auth-service_loss_1,RE1,Train Ticket,loss,biggest spike,6
+re1tt_ts-auth-service_loss_1,RE1,Train Ticket,loss,"biggest spike, robust",8
+re1tt_ts-auth-service_loss_2,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-auth-service_loss_2,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-auth-service_loss_2,RE1,Train Ticket,loss,"biggest spike, robust",3
+re1tt_ts-auth-service_loss_3,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-auth-service_loss_3,RE1,Train Ticket,loss,biggest spike,5
+re1tt_ts-auth-service_loss_3,RE1,Train Ticket,loss,"biggest spike, robust",9
+re1tt_ts-auth-service_loss_4,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-auth-service_loss_4,RE1,Train Ticket,loss,biggest spike,14
+re1tt_ts-auth-service_loss_4,RE1,Train Ticket,loss,"biggest spike, robust",21
+re1tt_ts-auth-service_loss_5,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-auth-service_loss_5,RE1,Train Ticket,loss,biggest spike,13
+re1tt_ts-auth-service_loss_5,RE1,Train Ticket,loss,"biggest spike, robust",17
+re1tt_ts-auth-service_mem_1,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-auth-service_mem_1,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-auth-service_mem_1,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-auth-service_mem_2,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-auth-service_mem_2,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-auth-service_mem_2,RE1,Train Ticket,mem,"biggest spike, robust",8
+re1tt_ts-auth-service_mem_3,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-auth-service_mem_3,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-auth-service_mem_3,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-auth-service_mem_4,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-auth-service_mem_4,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-auth-service_mem_4,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-auth-service_mem_5,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-auth-service_mem_5,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-auth-service_mem_5,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-order-service_cpu_1,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-order-service_cpu_1,RE1,Train Ticket,cpu,biggest spike,5
+re1tt_ts-order-service_cpu_1,RE1,Train Ticket,cpu,"biggest spike, robust",6
+re1tt_ts-order-service_cpu_2,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-order-service_cpu_2,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-order-service_cpu_2,RE1,Train Ticket,cpu,"biggest spike, robust",8
+re1tt_ts-order-service_cpu_3,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-order-service_cpu_3,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-order-service_cpu_3,RE1,Train Ticket,cpu,"biggest spike, robust",1
+re1tt_ts-order-service_cpu_4,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-order-service_cpu_4,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-order-service_cpu_4,RE1,Train Ticket,cpu,"biggest spike, robust",2
+re1tt_ts-order-service_cpu_5,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-order-service_cpu_5,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-order-service_cpu_5,RE1,Train Ticket,cpu,"biggest spike, robust",2
+re1tt_ts-order-service_delay_1,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-order-service_delay_1,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-order-service_delay_1,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-order-service_delay_2,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-order-service_delay_2,RE1,Train Ticket,delay,biggest spike,4
+re1tt_ts-order-service_delay_2,RE1,Train Ticket,delay,"biggest spike, robust",7
+re1tt_ts-order-service_delay_3,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-order-service_delay_3,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-order-service_delay_3,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-order-service_delay_4,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-order-service_delay_4,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-order-service_delay_4,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-order-service_delay_5,RE1,Train Ticket,delay,faultline,2
+re1tt_ts-order-service_delay_5,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-order-service_delay_5,RE1,Train Ticket,delay,"biggest spike, robust",2
+re1tt_ts-order-service_disk_1,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-order-service_disk_1,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-order-service_disk_1,RE1,Train Ticket,disk,"biggest spike, robust",9
+re1tt_ts-order-service_disk_2,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-order-service_disk_2,RE1,Train Ticket,disk,biggest spike,5
+re1tt_ts-order-service_disk_2,RE1,Train Ticket,disk,"biggest spike, robust",10
+re1tt_ts-order-service_disk_3,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-order-service_disk_3,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-order-service_disk_3,RE1,Train Ticket,disk,"biggest spike, robust",6
+re1tt_ts-order-service_disk_4,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-order-service_disk_4,RE1,Train Ticket,disk,biggest spike,8
+re1tt_ts-order-service_disk_4,RE1,Train Ticket,disk,"biggest spike, robust",12
+re1tt_ts-order-service_disk_5,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-order-service_disk_5,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-order-service_disk_5,RE1,Train Ticket,disk,"biggest spike, robust",9
+re1tt_ts-order-service_loss_1,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-order-service_loss_1,RE1,Train Ticket,loss,biggest spike,3
+re1tt_ts-order-service_loss_1,RE1,Train Ticket,loss,"biggest spike, robust",6
+re1tt_ts-order-service_loss_2,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-order-service_loss_2,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-order-service_loss_2,RE1,Train Ticket,loss,"biggest spike, robust",2
+re1tt_ts-order-service_loss_3,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-order-service_loss_3,RE1,Train Ticket,loss,biggest spike,3
+re1tt_ts-order-service_loss_3,RE1,Train Ticket,loss,"biggest spike, robust",5
+re1tt_ts-order-service_loss_4,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-order-service_loss_4,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-order-service_loss_4,RE1,Train Ticket,loss,"biggest spike, robust",5
+re1tt_ts-order-service_loss_5,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-order-service_loss_5,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-order-service_loss_5,RE1,Train Ticket,loss,"biggest spike, robust",3
+re1tt_ts-order-service_mem_1,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-order-service_mem_1,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-order-service_mem_1,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-order-service_mem_2,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-order-service_mem_2,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-order-service_mem_2,RE1,Train Ticket,mem,"biggest spike, robust",4
+re1tt_ts-order-service_mem_3,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-order-service_mem_3,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-order-service_mem_3,RE1,Train Ticket,mem,"biggest spike, robust",3
+re1tt_ts-order-service_mem_4,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-order-service_mem_4,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-order-service_mem_4,RE1,Train Ticket,mem,"biggest spike, robust",4
+re1tt_ts-order-service_mem_5,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-order-service_mem_5,RE1,Train Ticket,mem,biggest spike,3
+re1tt_ts-order-service_mem_5,RE1,Train Ticket,mem,"biggest spike, robust",5
+re1tt_ts-route-service_cpu_1,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-route-service_cpu_1,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-route-service_cpu_1,RE1,Train Ticket,cpu,"biggest spike, robust",1
+re1tt_ts-route-service_cpu_2,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-route-service_cpu_2,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-route-service_cpu_2,RE1,Train Ticket,cpu,"biggest spike, robust",4
+re1tt_ts-route-service_cpu_3,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-route-service_cpu_3,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-route-service_cpu_3,RE1,Train Ticket,cpu,"biggest spike, robust",3
+re1tt_ts-route-service_cpu_4,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-route-service_cpu_4,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-route-service_cpu_4,RE1,Train Ticket,cpu,"biggest spike, robust",2
+re1tt_ts-route-service_cpu_5,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-route-service_cpu_5,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-route-service_cpu_5,RE1,Train Ticket,cpu,"biggest spike, robust",2
+re1tt_ts-route-service_delay_1,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-route-service_delay_1,RE1,Train Ticket,delay,biggest spike,3
+re1tt_ts-route-service_delay_1,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-route-service_delay_2,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-route-service_delay_2,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-route-service_delay_2,RE1,Train Ticket,delay,"biggest spike, robust",2
+re1tt_ts-route-service_delay_3,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-route-service_delay_3,RE1,Train Ticket,delay,biggest spike,3
+re1tt_ts-route-service_delay_3,RE1,Train Ticket,delay,"biggest spike, robust",8
+re1tt_ts-route-service_delay_4,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-route-service_delay_4,RE1,Train Ticket,delay,biggest spike,5
+re1tt_ts-route-service_delay_4,RE1,Train Ticket,delay,"biggest spike, robust",5
+re1tt_ts-route-service_delay_5,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-route-service_delay_5,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-route-service_delay_5,RE1,Train Ticket,delay,"biggest spike, robust",2
+re1tt_ts-route-service_disk_1,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-route-service_disk_1,RE1,Train Ticket,disk,biggest spike,7
+re1tt_ts-route-service_disk_1,RE1,Train Ticket,disk,"biggest spike, robust",12
+re1tt_ts-route-service_disk_2,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-route-service_disk_2,RE1,Train Ticket,disk,biggest spike,4
+re1tt_ts-route-service_disk_2,RE1,Train Ticket,disk,"biggest spike, robust",7
+re1tt_ts-route-service_disk_3,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-route-service_disk_3,RE1,Train Ticket,disk,biggest spike,2
+re1tt_ts-route-service_disk_3,RE1,Train Ticket,disk,"biggest spike, robust",6
+re1tt_ts-route-service_disk_4,RE1,Train Ticket,disk,faultline,2
+re1tt_ts-route-service_disk_4,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-route-service_disk_4,RE1,Train Ticket,disk,"biggest spike, robust",7
+re1tt_ts-route-service_disk_5,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-route-service_disk_5,RE1,Train Ticket,disk,biggest spike,4
+re1tt_ts-route-service_disk_5,RE1,Train Ticket,disk,"biggest spike, robust",6
+re1tt_ts-route-service_loss_1,RE1,Train Ticket,loss,faultline,4
+re1tt_ts-route-service_loss_1,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-route-service_loss_1,RE1,Train Ticket,loss,"biggest spike, robust",6
+re1tt_ts-route-service_loss_2,RE1,Train Ticket,loss,faultline,2
+re1tt_ts-route-service_loss_2,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-route-service_loss_2,RE1,Train Ticket,loss,"biggest spike, robust",5
+re1tt_ts-route-service_loss_3,RE1,Train Ticket,loss,faultline,2
+re1tt_ts-route-service_loss_3,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-route-service_loss_3,RE1,Train Ticket,loss,"biggest spike, robust",4
+re1tt_ts-route-service_loss_4,RE1,Train Ticket,loss,faultline,4
+re1tt_ts-route-service_loss_4,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-route-service_loss_4,RE1,Train Ticket,loss,"biggest spike, robust",4
+re1tt_ts-route-service_loss_5,RE1,Train Ticket,loss,faultline,4
+re1tt_ts-route-service_loss_5,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-route-service_loss_5,RE1,Train Ticket,loss,"biggest spike, robust",5
+re1tt_ts-route-service_mem_1,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-route-service_mem_1,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-route-service_mem_1,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-route-service_mem_2,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-route-service_mem_2,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-route-service_mem_2,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-route-service_mem_3,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-route-service_mem_3,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-route-service_mem_3,RE1,Train Ticket,mem,"biggest spike, robust",4
+re1tt_ts-route-service_mem_4,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-route-service_mem_4,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-route-service_mem_4,RE1,Train Ticket,mem,"biggest spike, robust",2
+re1tt_ts-route-service_mem_5,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-route-service_mem_5,RE1,Train Ticket,mem,biggest spike,8
+re1tt_ts-route-service_mem_5,RE1,Train Ticket,mem,"biggest spike, robust",11
+re1tt_ts-train-service_cpu_1,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-train-service_cpu_1,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-train-service_cpu_1,RE1,Train Ticket,cpu,"biggest spike, robust",2
+re1tt_ts-train-service_cpu_2,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-train-service_cpu_2,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-train-service_cpu_2,RE1,Train Ticket,cpu,"biggest spike, robust",5
+re1tt_ts-train-service_cpu_3,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-train-service_cpu_3,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-train-service_cpu_3,RE1,Train Ticket,cpu,"biggest spike, robust",7
+re1tt_ts-train-service_cpu_4,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-train-service_cpu_4,RE1,Train Ticket,cpu,biggest spike,1
+re1tt_ts-train-service_cpu_4,RE1,Train Ticket,cpu,"biggest spike, robust",3
+re1tt_ts-train-service_cpu_5,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-train-service_cpu_5,RE1,Train Ticket,cpu,biggest spike,2
+re1tt_ts-train-service_cpu_5,RE1,Train Ticket,cpu,"biggest spike, robust",1
+re1tt_ts-train-service_delay_1,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-train-service_delay_1,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-train-service_delay_1,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-train-service_delay_2,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-train-service_delay_2,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-train-service_delay_2,RE1,Train Ticket,delay,"biggest spike, robust",4
+re1tt_ts-train-service_delay_3,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-train-service_delay_3,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-train-service_delay_3,RE1,Train Ticket,delay,"biggest spike, robust",8
+re1tt_ts-train-service_delay_4,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-train-service_delay_4,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-train-service_delay_4,RE1,Train Ticket,delay,"biggest spike, robust",2
+re1tt_ts-train-service_delay_5,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-train-service_delay_5,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-train-service_delay_5,RE1,Train Ticket,delay,"biggest spike, robust",4
+re1tt_ts-train-service_disk_1,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-train-service_disk_1,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-train-service_disk_1,RE1,Train Ticket,disk,"biggest spike, robust",3
+re1tt_ts-train-service_disk_2,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-train-service_disk_2,RE1,Train Ticket,disk,biggest spike,4
+re1tt_ts-train-service_disk_2,RE1,Train Ticket,disk,"biggest spike, robust",13
+re1tt_ts-train-service_disk_3,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-train-service_disk_3,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-train-service_disk_3,RE1,Train Ticket,disk,"biggest spike, robust",10
+re1tt_ts-train-service_disk_4,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-train-service_disk_4,RE1,Train Ticket,disk,biggest spike,7
+re1tt_ts-train-service_disk_4,RE1,Train Ticket,disk,"biggest spike, robust",10
+re1tt_ts-train-service_disk_5,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-train-service_disk_5,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-train-service_disk_5,RE1,Train Ticket,disk,"biggest spike, robust",6
+re1tt_ts-train-service_loss_1,RE1,Train Ticket,loss,faultline,2
+re1tt_ts-train-service_loss_1,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-train-service_loss_1,RE1,Train Ticket,loss,"biggest spike, robust",11
+re1tt_ts-train-service_loss_2,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-train-service_loss_2,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-train-service_loss_2,RE1,Train Ticket,loss,"biggest spike, robust",1
+re1tt_ts-train-service_loss_3,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-train-service_loss_3,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-train-service_loss_3,RE1,Train Ticket,loss,"biggest spike, robust",1
+re1tt_ts-train-service_loss_4,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-train-service_loss_4,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-train-service_loss_4,RE1,Train Ticket,loss,"biggest spike, robust",3
+re1tt_ts-train-service_loss_5,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-train-service_loss_5,RE1,Train Ticket,loss,biggest spike,1
+re1tt_ts-train-service_loss_5,RE1,Train Ticket,loss,"biggest spike, robust",4
+re1tt_ts-train-service_mem_1,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-train-service_mem_1,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-train-service_mem_1,RE1,Train Ticket,mem,"biggest spike, robust",2
+re1tt_ts-train-service_mem_2,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-train-service_mem_2,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-train-service_mem_2,RE1,Train Ticket,mem,"biggest spike, robust",2
+re1tt_ts-train-service_mem_3,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-train-service_mem_3,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-train-service_mem_3,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-train-service_mem_4,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-train-service_mem_4,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-train-service_mem_4,RE1,Train Ticket,mem,"biggest spike, robust",3
+re1tt_ts-train-service_mem_5,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-train-service_mem_5,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-train-service_mem_5,RE1,Train Ticket,mem,"biggest spike, robust",1
+re1tt_ts-travel-service_cpu_1,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-travel-service_cpu_1,RE1,Train Ticket,cpu,biggest spike,4
+re1tt_ts-travel-service_cpu_1,RE1,Train Ticket,cpu,"biggest spike, robust",10
+re1tt_ts-travel-service_cpu_2,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-travel-service_cpu_2,RE1,Train Ticket,cpu,biggest spike,6
+re1tt_ts-travel-service_cpu_2,RE1,Train Ticket,cpu,"biggest spike, robust",6
+re1tt_ts-travel-service_cpu_3,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-travel-service_cpu_3,RE1,Train Ticket,cpu,biggest spike,4
+re1tt_ts-travel-service_cpu_3,RE1,Train Ticket,cpu,"biggest spike, robust",3
+re1tt_ts-travel-service_cpu_4,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-travel-service_cpu_4,RE1,Train Ticket,cpu,biggest spike,4
+re1tt_ts-travel-service_cpu_4,RE1,Train Ticket,cpu,"biggest spike, robust",11
+re1tt_ts-travel-service_cpu_5,RE1,Train Ticket,cpu,faultline,1
+re1tt_ts-travel-service_cpu_5,RE1,Train Ticket,cpu,biggest spike,4
+re1tt_ts-travel-service_cpu_5,RE1,Train Ticket,cpu,"biggest spike, robust",10
+re1tt_ts-travel-service_delay_1,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-travel-service_delay_1,RE1,Train Ticket,delay,biggest spike,5
+re1tt_ts-travel-service_delay_1,RE1,Train Ticket,delay,"biggest spike, robust",5
+re1tt_ts-travel-service_delay_2,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-travel-service_delay_2,RE1,Train Ticket,delay,biggest spike,2
+re1tt_ts-travel-service_delay_2,RE1,Train Ticket,delay,"biggest spike, robust",10
+re1tt_ts-travel-service_delay_3,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-travel-service_delay_3,RE1,Train Ticket,delay,biggest spike,1
+re1tt_ts-travel-service_delay_3,RE1,Train Ticket,delay,"biggest spike, robust",3
+re1tt_ts-travel-service_delay_4,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-travel-service_delay_4,RE1,Train Ticket,delay,biggest spike,7
+re1tt_ts-travel-service_delay_4,RE1,Train Ticket,delay,"biggest spike, robust",9
+re1tt_ts-travel-service_delay_5,RE1,Train Ticket,delay,faultline,1
+re1tt_ts-travel-service_delay_5,RE1,Train Ticket,delay,biggest spike,6
+re1tt_ts-travel-service_delay_5,RE1,Train Ticket,delay,"biggest spike, robust",13
+re1tt_ts-travel-service_disk_1,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-travel-service_disk_1,RE1,Train Ticket,disk,biggest spike,1
+re1tt_ts-travel-service_disk_1,RE1,Train Ticket,disk,"biggest spike, robust",9
+re1tt_ts-travel-service_disk_2,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-travel-service_disk_2,RE1,Train Ticket,disk,biggest spike,3
+re1tt_ts-travel-service_disk_2,RE1,Train Ticket,disk,"biggest spike, robust",15
+re1tt_ts-travel-service_disk_3,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-travel-service_disk_3,RE1,Train Ticket,disk,biggest spike,4
+re1tt_ts-travel-service_disk_3,RE1,Train Ticket,disk,"biggest spike, robust",10
+re1tt_ts-travel-service_disk_4,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-travel-service_disk_4,RE1,Train Ticket,disk,biggest spike,1
+re1tt_ts-travel-service_disk_4,RE1,Train Ticket,disk,"biggest spike, robust",11
+re1tt_ts-travel-service_disk_5,RE1,Train Ticket,disk,faultline,1
+re1tt_ts-travel-service_disk_5,RE1,Train Ticket,disk,biggest spike,5
+re1tt_ts-travel-service_disk_5,RE1,Train Ticket,disk,"biggest spike, robust",11
+re1tt_ts-travel-service_loss_1,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-travel-service_loss_1,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-travel-service_loss_1,RE1,Train Ticket,loss,"biggest spike, robust",6
+re1tt_ts-travel-service_loss_2,RE1,Train Ticket,loss,faultline,8
+re1tt_ts-travel-service_loss_2,RE1,Train Ticket,loss,biggest spike,53
+re1tt_ts-travel-service_loss_2,RE1,Train Ticket,loss,"biggest spike, robust",61
+re1tt_ts-travel-service_loss_3,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-travel-service_loss_3,RE1,Train Ticket,loss,biggest spike,4
+re1tt_ts-travel-service_loss_3,RE1,Train Ticket,loss,"biggest spike, robust",3
+re1tt_ts-travel-service_loss_4,RE1,Train Ticket,loss,faultline,1
+re1tt_ts-travel-service_loss_4,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-travel-service_loss_4,RE1,Train Ticket,loss,"biggest spike, robust",2
+re1tt_ts-travel-service_loss_5,RE1,Train Ticket,loss,faultline,2
+re1tt_ts-travel-service_loss_5,RE1,Train Ticket,loss,biggest spike,2
+re1tt_ts-travel-service_loss_5,RE1,Train Ticket,loss,"biggest spike, robust",1
+re1tt_ts-travel-service_mem_1,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-travel-service_mem_1,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-travel-service_mem_1,RE1,Train Ticket,mem,"biggest spike, robust",2
+re1tt_ts-travel-service_mem_2,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-travel-service_mem_2,RE1,Train Ticket,mem,biggest spike,4
+re1tt_ts-travel-service_mem_2,RE1,Train Ticket,mem,"biggest spike, robust",11
+re1tt_ts-travel-service_mem_3,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-travel-service_mem_3,RE1,Train Ticket,mem,biggest spike,2
+re1tt_ts-travel-service_mem_3,RE1,Train Ticket,mem,"biggest spike, robust",3
+re1tt_ts-travel-service_mem_4,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-travel-service_mem_4,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-travel-service_mem_4,RE1,Train Ticket,mem,"biggest spike, robust",3
+re1tt_ts-travel-service_mem_5,RE1,Train Ticket,mem,faultline,1
+re1tt_ts-travel-service_mem_5,RE1,Train Ticket,mem,biggest spike,1
+re1tt_ts-travel-service_mem_5,RE1,Train Ticket,mem,"biggest spike, robust",1
+re2ob_checkoutservice_cpu_1,RE2,Online Boutique,cpu,faultline,1
+re2ob_checkoutservice_cpu_1,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_checkoutservice_cpu_1,RE2,Online Boutique,cpu,"biggest spike, robust",3
+re2ob_checkoutservice_cpu_2,RE2,Online Boutique,cpu,faultline,1
+re2ob_checkoutservice_cpu_2,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_checkoutservice_cpu_2,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_checkoutservice_cpu_3,RE2,Online Boutique,cpu,faultline,1
+re2ob_checkoutservice_cpu_3,RE2,Online Boutique,cpu,biggest spike,2
+re2ob_checkoutservice_cpu_3,RE2,Online Boutique,cpu,"biggest spike, robust",3
+re2ob_checkoutservice_delay_1,RE2,Online Boutique,delay,faultline,1
+re2ob_checkoutservice_delay_1,RE2,Online Boutique,delay,biggest spike,4
+re2ob_checkoutservice_delay_1,RE2,Online Boutique,delay,"biggest spike, robust",5
+re2ob_checkoutservice_delay_2,RE2,Online Boutique,delay,faultline,1
+re2ob_checkoutservice_delay_2,RE2,Online Boutique,delay,biggest spike,4
+re2ob_checkoutservice_delay_2,RE2,Online Boutique,delay,"biggest spike, robust",5
+re2ob_checkoutservice_delay_3,RE2,Online Boutique,delay,faultline,1
+re2ob_checkoutservice_delay_3,RE2,Online Boutique,delay,biggest spike,4
+re2ob_checkoutservice_delay_3,RE2,Online Boutique,delay,"biggest spike, robust",4
+re2ob_checkoutservice_disk_1,RE2,Online Boutique,disk,faultline,1
+re2ob_checkoutservice_disk_1,RE2,Online Boutique,disk,biggest spike,1
+re2ob_checkoutservice_disk_1,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_checkoutservice_disk_2,RE2,Online Boutique,disk,faultline,1
+re2ob_checkoutservice_disk_2,RE2,Online Boutique,disk,biggest spike,1
+re2ob_checkoutservice_disk_2,RE2,Online Boutique,disk,"biggest spike, robust",2
+re2ob_checkoutservice_disk_3,RE2,Online Boutique,disk,faultline,1
+re2ob_checkoutservice_disk_3,RE2,Online Boutique,disk,biggest spike,1
+re2ob_checkoutservice_disk_3,RE2,Online Boutique,disk,"biggest spike, robust",2
+re2ob_checkoutservice_loss_1,RE2,Online Boutique,loss,faultline,1
+re2ob_checkoutservice_loss_1,RE2,Online Boutique,loss,biggest spike,1
+re2ob_checkoutservice_loss_1,RE2,Online Boutique,loss,"biggest spike, robust",3
+re2ob_checkoutservice_loss_2,RE2,Online Boutique,loss,faultline,1
+re2ob_checkoutservice_loss_2,RE2,Online Boutique,loss,biggest spike,2
+re2ob_checkoutservice_loss_2,RE2,Online Boutique,loss,"biggest spike, robust",3
+re2ob_checkoutservice_loss_3,RE2,Online Boutique,loss,faultline,1
+re2ob_checkoutservice_loss_3,RE2,Online Boutique,loss,biggest spike,1
+re2ob_checkoutservice_loss_3,RE2,Online Boutique,loss,"biggest spike, robust",2
+re2ob_checkoutservice_mem_1,RE2,Online Boutique,mem,faultline,1
+re2ob_checkoutservice_mem_1,RE2,Online Boutique,mem,biggest spike,1
+re2ob_checkoutservice_mem_1,RE2,Online Boutique,mem,"biggest spike, robust",3
+re2ob_checkoutservice_mem_2,RE2,Online Boutique,mem,faultline,1
+re2ob_checkoutservice_mem_2,RE2,Online Boutique,mem,biggest spike,1
+re2ob_checkoutservice_mem_2,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_checkoutservice_mem_3,RE2,Online Boutique,mem,faultline,1
+re2ob_checkoutservice_mem_3,RE2,Online Boutique,mem,biggest spike,1
+re2ob_checkoutservice_mem_3,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_checkoutservice_socket_1,RE2,Online Boutique,socket,faultline,1
+re2ob_checkoutservice_socket_1,RE2,Online Boutique,socket,biggest spike,1
+re2ob_checkoutservice_socket_1,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_checkoutservice_socket_2,RE2,Online Boutique,socket,faultline,1
+re2ob_checkoutservice_socket_2,RE2,Online Boutique,socket,biggest spike,1
+re2ob_checkoutservice_socket_2,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_checkoutservice_socket_3,RE2,Online Boutique,socket,faultline,1
+re2ob_checkoutservice_socket_3,RE2,Online Boutique,socket,biggest spike,1
+re2ob_checkoutservice_socket_3,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ob_currencyservice_cpu_1,RE2,Online Boutique,cpu,faultline,1
+re2ob_currencyservice_cpu_1,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_currencyservice_cpu_1,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_currencyservice_cpu_2,RE2,Online Boutique,cpu,faultline,1
+re2ob_currencyservice_cpu_2,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_currencyservice_cpu_2,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_currencyservice_cpu_3,RE2,Online Boutique,cpu,faultline,1
+re2ob_currencyservice_cpu_3,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_currencyservice_cpu_3,RE2,Online Boutique,cpu,"biggest spike, robust",3
+re2ob_currencyservice_delay_1,RE2,Online Boutique,delay,faultline,1
+re2ob_currencyservice_delay_1,RE2,Online Boutique,delay,biggest spike,1
+re2ob_currencyservice_delay_1,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_currencyservice_delay_2,RE2,Online Boutique,delay,faultline,1
+re2ob_currencyservice_delay_2,RE2,Online Boutique,delay,biggest spike,1
+re2ob_currencyservice_delay_2,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_currencyservice_delay_3,RE2,Online Boutique,delay,faultline,1
+re2ob_currencyservice_delay_3,RE2,Online Boutique,delay,biggest spike,1
+re2ob_currencyservice_delay_3,RE2,Online Boutique,delay,"biggest spike, robust",3
+re2ob_currencyservice_disk_1,RE2,Online Boutique,disk,faultline,1
+re2ob_currencyservice_disk_1,RE2,Online Boutique,disk,biggest spike,1
+re2ob_currencyservice_disk_1,RE2,Online Boutique,disk,"biggest spike, robust",2
+re2ob_currencyservice_disk_2,RE2,Online Boutique,disk,faultline,1
+re2ob_currencyservice_disk_2,RE2,Online Boutique,disk,biggest spike,1
+re2ob_currencyservice_disk_2,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_currencyservice_disk_3,RE2,Online Boutique,disk,faultline,1
+re2ob_currencyservice_disk_3,RE2,Online Boutique,disk,biggest spike,1
+re2ob_currencyservice_disk_3,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_currencyservice_loss_1,RE2,Online Boutique,loss,faultline,1
+re2ob_currencyservice_loss_1,RE2,Online Boutique,loss,biggest spike,1
+re2ob_currencyservice_loss_1,RE2,Online Boutique,loss,"biggest spike, robust",2
+re2ob_currencyservice_loss_2,RE2,Online Boutique,loss,faultline,3
+re2ob_currencyservice_loss_2,RE2,Online Boutique,loss,biggest spike,2
+re2ob_currencyservice_loss_2,RE2,Online Boutique,loss,"biggest spike, robust",3
+re2ob_currencyservice_loss_3,RE2,Online Boutique,loss,faultline,2
+re2ob_currencyservice_loss_3,RE2,Online Boutique,loss,biggest spike,2
+re2ob_currencyservice_loss_3,RE2,Online Boutique,loss,"biggest spike, robust",4
+re2ob_currencyservice_mem_1,RE2,Online Boutique,mem,faultline,1
+re2ob_currencyservice_mem_1,RE2,Online Boutique,mem,biggest spike,1
+re2ob_currencyservice_mem_1,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_currencyservice_mem_2,RE2,Online Boutique,mem,faultline,1
+re2ob_currencyservice_mem_2,RE2,Online Boutique,mem,biggest spike,1
+re2ob_currencyservice_mem_2,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_currencyservice_mem_3,RE2,Online Boutique,mem,faultline,1
+re2ob_currencyservice_mem_3,RE2,Online Boutique,mem,biggest spike,1
+re2ob_currencyservice_mem_3,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_currencyservice_socket_1,RE2,Online Boutique,socket,faultline,1
+re2ob_currencyservice_socket_1,RE2,Online Boutique,socket,biggest spike,1
+re2ob_currencyservice_socket_1,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ob_currencyservice_socket_2,RE2,Online Boutique,socket,faultline,1
+re2ob_currencyservice_socket_2,RE2,Online Boutique,socket,biggest spike,1
+re2ob_currencyservice_socket_2,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ob_currencyservice_socket_3,RE2,Online Boutique,socket,faultline,1
+re2ob_currencyservice_socket_3,RE2,Online Boutique,socket,biggest spike,2
+re2ob_currencyservice_socket_3,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ob_emailservice_cpu_1,RE2,Online Boutique,cpu,faultline,1
+re2ob_emailservice_cpu_1,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_emailservice_cpu_1,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_emailservice_cpu_2,RE2,Online Boutique,cpu,faultline,1
+re2ob_emailservice_cpu_2,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_emailservice_cpu_2,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_emailservice_cpu_3,RE2,Online Boutique,cpu,faultline,1
+re2ob_emailservice_cpu_3,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_emailservice_cpu_3,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_emailservice_delay_1,RE2,Online Boutique,delay,faultline,1
+re2ob_emailservice_delay_1,RE2,Online Boutique,delay,biggest spike,1
+re2ob_emailservice_delay_1,RE2,Online Boutique,delay,"biggest spike, robust",1
+re2ob_emailservice_delay_2,RE2,Online Boutique,delay,faultline,1
+re2ob_emailservice_delay_2,RE2,Online Boutique,delay,biggest spike,1
+re2ob_emailservice_delay_2,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_emailservice_delay_3,RE2,Online Boutique,delay,faultline,1
+re2ob_emailservice_delay_3,RE2,Online Boutique,delay,biggest spike,1
+re2ob_emailservice_delay_3,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_emailservice_disk_1,RE2,Online Boutique,disk,faultline,1
+re2ob_emailservice_disk_1,RE2,Online Boutique,disk,biggest spike,1
+re2ob_emailservice_disk_1,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_emailservice_disk_2,RE2,Online Boutique,disk,faultline,1
+re2ob_emailservice_disk_2,RE2,Online Boutique,disk,biggest spike,1
+re2ob_emailservice_disk_2,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_emailservice_disk_3,RE2,Online Boutique,disk,faultline,1
+re2ob_emailservice_disk_3,RE2,Online Boutique,disk,biggest spike,1
+re2ob_emailservice_disk_3,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_emailservice_loss_1,RE2,Online Boutique,loss,faultline,1
+re2ob_emailservice_loss_1,RE2,Online Boutique,loss,biggest spike,1
+re2ob_emailservice_loss_1,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_emailservice_loss_2,RE2,Online Boutique,loss,faultline,1
+re2ob_emailservice_loss_2,RE2,Online Boutique,loss,biggest spike,1
+re2ob_emailservice_loss_2,RE2,Online Boutique,loss,"biggest spike, robust",2
+re2ob_emailservice_loss_3,RE2,Online Boutique,loss,faultline,1
+re2ob_emailservice_loss_3,RE2,Online Boutique,loss,biggest spike,1
+re2ob_emailservice_loss_3,RE2,Online Boutique,loss,"biggest spike, robust",2
+re2ob_emailservice_mem_1,RE2,Online Boutique,mem,faultline,1
+re2ob_emailservice_mem_1,RE2,Online Boutique,mem,biggest spike,1
+re2ob_emailservice_mem_1,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_emailservice_mem_2,RE2,Online Boutique,mem,faultline,1
+re2ob_emailservice_mem_2,RE2,Online Boutique,mem,biggest spike,1
+re2ob_emailservice_mem_2,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_emailservice_mem_3,RE2,Online Boutique,mem,faultline,1
+re2ob_emailservice_mem_3,RE2,Online Boutique,mem,biggest spike,1
+re2ob_emailservice_mem_3,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_emailservice_socket_1,RE2,Online Boutique,socket,faultline,1
+re2ob_emailservice_socket_1,RE2,Online Boutique,socket,biggest spike,1
+re2ob_emailservice_socket_1,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_emailservice_socket_2,RE2,Online Boutique,socket,faultline,1
+re2ob_emailservice_socket_2,RE2,Online Boutique,socket,biggest spike,1
+re2ob_emailservice_socket_2,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_emailservice_socket_3,RE2,Online Boutique,socket,faultline,1
+re2ob_emailservice_socket_3,RE2,Online Boutique,socket,biggest spike,1
+re2ob_emailservice_socket_3,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_productcatalogservice_cpu_1,RE2,Online Boutique,cpu,faultline,1
+re2ob_productcatalogservice_cpu_1,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_productcatalogservice_cpu_1,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_productcatalogservice_cpu_2,RE2,Online Boutique,cpu,faultline,1
+re2ob_productcatalogservice_cpu_2,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_productcatalogservice_cpu_2,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_productcatalogservice_cpu_3,RE2,Online Boutique,cpu,faultline,1
+re2ob_productcatalogservice_cpu_3,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_productcatalogservice_cpu_3,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_productcatalogservice_delay_1,RE2,Online Boutique,delay,faultline,3
+re2ob_productcatalogservice_delay_1,RE2,Online Boutique,delay,biggest spike,1
+re2ob_productcatalogservice_delay_1,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_productcatalogservice_delay_2,RE2,Online Boutique,delay,faultline,3
+re2ob_productcatalogservice_delay_2,RE2,Online Boutique,delay,biggest spike,1
+re2ob_productcatalogservice_delay_2,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_productcatalogservice_delay_3,RE2,Online Boutique,delay,faultline,3
+re2ob_productcatalogservice_delay_3,RE2,Online Boutique,delay,biggest spike,1
+re2ob_productcatalogservice_delay_3,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_productcatalogservice_disk_1,RE2,Online Boutique,disk,faultline,1
+re2ob_productcatalogservice_disk_1,RE2,Online Boutique,disk,biggest spike,1
+re2ob_productcatalogservice_disk_1,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_productcatalogservice_disk_2,RE2,Online Boutique,disk,faultline,1
+re2ob_productcatalogservice_disk_2,RE2,Online Boutique,disk,biggest spike,1
+re2ob_productcatalogservice_disk_2,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_productcatalogservice_disk_3,RE2,Online Boutique,disk,faultline,1
+re2ob_productcatalogservice_disk_3,RE2,Online Boutique,disk,biggest spike,1
+re2ob_productcatalogservice_disk_3,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_productcatalogservice_loss_1,RE2,Online Boutique,loss,faultline,2
+re2ob_productcatalogservice_loss_1,RE2,Online Boutique,loss,biggest spike,1
+re2ob_productcatalogservice_loss_1,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_productcatalogservice_loss_2,RE2,Online Boutique,loss,faultline,1
+re2ob_productcatalogservice_loss_2,RE2,Online Boutique,loss,biggest spike,1
+re2ob_productcatalogservice_loss_2,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_productcatalogservice_loss_3,RE2,Online Boutique,loss,faultline,3
+re2ob_productcatalogservice_loss_3,RE2,Online Boutique,loss,biggest spike,2
+re2ob_productcatalogservice_loss_3,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_productcatalogservice_mem_1,RE2,Online Boutique,mem,faultline,1
+re2ob_productcatalogservice_mem_1,RE2,Online Boutique,mem,biggest spike,1
+re2ob_productcatalogservice_mem_1,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_productcatalogservice_mem_2,RE2,Online Boutique,mem,faultline,1
+re2ob_productcatalogservice_mem_2,RE2,Online Boutique,mem,biggest spike,1
+re2ob_productcatalogservice_mem_2,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_productcatalogservice_mem_3,RE2,Online Boutique,mem,faultline,1
+re2ob_productcatalogservice_mem_3,RE2,Online Boutique,mem,biggest spike,2
+re2ob_productcatalogservice_mem_3,RE2,Online Boutique,mem,"biggest spike, robust",3
+re2ob_productcatalogservice_socket_1,RE2,Online Boutique,socket,faultline,1
+re2ob_productcatalogservice_socket_1,RE2,Online Boutique,socket,biggest spike,1
+re2ob_productcatalogservice_socket_1,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_productcatalogservice_socket_2,RE2,Online Boutique,socket,faultline,1
+re2ob_productcatalogservice_socket_2,RE2,Online Boutique,socket,biggest spike,1
+re2ob_productcatalogservice_socket_2,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ob_productcatalogservice_socket_3,RE2,Online Boutique,socket,faultline,1
+re2ob_productcatalogservice_socket_3,RE2,Online Boutique,socket,biggest spike,1
+re2ob_productcatalogservice_socket_3,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_recommendationservice_cpu_1,RE2,Online Boutique,cpu,faultline,1
+re2ob_recommendationservice_cpu_1,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_recommendationservice_cpu_1,RE2,Online Boutique,cpu,"biggest spike, robust",2
+re2ob_recommendationservice_cpu_2,RE2,Online Boutique,cpu,faultline,1
+re2ob_recommendationservice_cpu_2,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_recommendationservice_cpu_2,RE2,Online Boutique,cpu,"biggest spike, robust",1
+re2ob_recommendationservice_cpu_3,RE2,Online Boutique,cpu,faultline,1
+re2ob_recommendationservice_cpu_3,RE2,Online Boutique,cpu,biggest spike,1
+re2ob_recommendationservice_cpu_3,RE2,Online Boutique,cpu,"biggest spike, robust",3
+re2ob_recommendationservice_delay_1,RE2,Online Boutique,delay,faultline,1
+re2ob_recommendationservice_delay_1,RE2,Online Boutique,delay,biggest spike,1
+re2ob_recommendationservice_delay_1,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_recommendationservice_delay_2,RE2,Online Boutique,delay,faultline,1
+re2ob_recommendationservice_delay_2,RE2,Online Boutique,delay,biggest spike,1
+re2ob_recommendationservice_delay_2,RE2,Online Boutique,delay,"biggest spike, robust",1
+re2ob_recommendationservice_delay_3,RE2,Online Boutique,delay,faultline,1
+re2ob_recommendationservice_delay_3,RE2,Online Boutique,delay,biggest spike,1
+re2ob_recommendationservice_delay_3,RE2,Online Boutique,delay,"biggest spike, robust",2
+re2ob_recommendationservice_disk_1,RE2,Online Boutique,disk,faultline,1
+re2ob_recommendationservice_disk_1,RE2,Online Boutique,disk,biggest spike,1
+re2ob_recommendationservice_disk_1,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_recommendationservice_disk_2,RE2,Online Boutique,disk,faultline,1
+re2ob_recommendationservice_disk_2,RE2,Online Boutique,disk,biggest spike,1
+re2ob_recommendationservice_disk_2,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_recommendationservice_disk_3,RE2,Online Boutique,disk,faultline,1
+re2ob_recommendationservice_disk_3,RE2,Online Boutique,disk,biggest spike,1
+re2ob_recommendationservice_disk_3,RE2,Online Boutique,disk,"biggest spike, robust",1
+re2ob_recommendationservice_loss_1,RE2,Online Boutique,loss,faultline,1
+re2ob_recommendationservice_loss_1,RE2,Online Boutique,loss,biggest spike,1
+re2ob_recommendationservice_loss_1,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_recommendationservice_loss_2,RE2,Online Boutique,loss,faultline,1
+re2ob_recommendationservice_loss_2,RE2,Online Boutique,loss,biggest spike,1
+re2ob_recommendationservice_loss_2,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_recommendationservice_loss_3,RE2,Online Boutique,loss,faultline,1
+re2ob_recommendationservice_loss_3,RE2,Online Boutique,loss,biggest spike,1
+re2ob_recommendationservice_loss_3,RE2,Online Boutique,loss,"biggest spike, robust",1
+re2ob_recommendationservice_mem_1,RE2,Online Boutique,mem,faultline,1
+re2ob_recommendationservice_mem_1,RE2,Online Boutique,mem,biggest spike,1
+re2ob_recommendationservice_mem_1,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_recommendationservice_mem_2,RE2,Online Boutique,mem,faultline,1
+re2ob_recommendationservice_mem_2,RE2,Online Boutique,mem,biggest spike,1
+re2ob_recommendationservice_mem_2,RE2,Online Boutique,mem,"biggest spike, robust",2
+re2ob_recommendationservice_mem_3,RE2,Online Boutique,mem,faultline,1
+re2ob_recommendationservice_mem_3,RE2,Online Boutique,mem,biggest spike,1
+re2ob_recommendationservice_mem_3,RE2,Online Boutique,mem,"biggest spike, robust",1
+re2ob_recommendationservice_socket_1,RE2,Online Boutique,socket,faultline,1
+re2ob_recommendationservice_socket_1,RE2,Online Boutique,socket,biggest spike,1
+re2ob_recommendationservice_socket_1,RE2,Online Boutique,socket,"biggest spike, robust",2
+re2ob_recommendationservice_socket_2,RE2,Online Boutique,socket,faultline,1
+re2ob_recommendationservice_socket_2,RE2,Online Boutique,socket,biggest spike,1
+re2ob_recommendationservice_socket_2,RE2,Online Boutique,socket,"biggest spike, robust",1
+re2ob_recommendationservice_socket_3,RE2,Online Boutique,socket,faultline,1
+re2ob_recommendationservice_socket_3,RE2,Online Boutique,socket,biggest spike,1
+re2ob_recommendationservice_socket_3,RE2,Online Boutique,socket,"biggest spike, robust",3
+re2ss_carts_cpu_1,RE2,Sock Shop,cpu,faultline,1
+re2ss_carts_cpu_1,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_carts_cpu_1,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_carts_cpu_2,RE2,Sock Shop,cpu,faultline,1
+re2ss_carts_cpu_2,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_carts_cpu_2,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_carts_cpu_3,RE2,Sock Shop,cpu,faultline,1
+re2ss_carts_cpu_3,RE2,Sock Shop,cpu,biggest spike,2
+re2ss_carts_cpu_3,RE2,Sock Shop,cpu,"biggest spike, robust",4
+re2ss_carts_delay_1,RE2,Sock Shop,delay,faultline,1
+re2ss_carts_delay_1,RE2,Sock Shop,delay,biggest spike,2
+re2ss_carts_delay_1,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_carts_delay_2,RE2,Sock Shop,delay,faultline,1
+re2ss_carts_delay_2,RE2,Sock Shop,delay,biggest spike,1
+re2ss_carts_delay_2,RE2,Sock Shop,delay,"biggest spike, robust",3
+re2ss_carts_delay_3,RE2,Sock Shop,delay,faultline,1
+re2ss_carts_delay_3,RE2,Sock Shop,delay,biggest spike,2
+re2ss_carts_delay_3,RE2,Sock Shop,delay,"biggest spike, robust",4
+re2ss_carts_disk_1,RE2,Sock Shop,disk,faultline,1
+re2ss_carts_disk_1,RE2,Sock Shop,disk,biggest spike,1
+re2ss_carts_disk_1,RE2,Sock Shop,disk,"biggest spike, robust",2
+re2ss_carts_disk_2,RE2,Sock Shop,disk,faultline,1
+re2ss_carts_disk_2,RE2,Sock Shop,disk,biggest spike,1
+re2ss_carts_disk_2,RE2,Sock Shop,disk,"biggest spike, robust",2
+re2ss_carts_disk_3,RE2,Sock Shop,disk,faultline,1
+re2ss_carts_disk_3,RE2,Sock Shop,disk,biggest spike,1
+re2ss_carts_disk_3,RE2,Sock Shop,disk,"biggest spike, robust",2
+re2ss_carts_loss_1,RE2,Sock Shop,loss,faultline,1
+re2ss_carts_loss_1,RE2,Sock Shop,loss,biggest spike,2
+re2ss_carts_loss_1,RE2,Sock Shop,loss,"biggest spike, robust",3
+re2ss_carts_loss_2,RE2,Sock Shop,loss,faultline,1
+re2ss_carts_loss_2,RE2,Sock Shop,loss,biggest spike,1
+re2ss_carts_loss_2,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_carts_loss_3,RE2,Sock Shop,loss,faultline,1
+re2ss_carts_loss_3,RE2,Sock Shop,loss,biggest spike,1
+re2ss_carts_loss_3,RE2,Sock Shop,loss,"biggest spike, robust",3
+re2ss_carts_mem_1,RE2,Sock Shop,mem,faultline,1
+re2ss_carts_mem_1,RE2,Sock Shop,mem,biggest spike,1
+re2ss_carts_mem_1,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_carts_mem_2,RE2,Sock Shop,mem,faultline,1
+re2ss_carts_mem_2,RE2,Sock Shop,mem,biggest spike,1
+re2ss_carts_mem_2,RE2,Sock Shop,mem,"biggest spike, robust",1
+re2ss_carts_mem_3,RE2,Sock Shop,mem,faultline,1
+re2ss_carts_mem_3,RE2,Sock Shop,mem,biggest spike,1
+re2ss_carts_mem_3,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_carts_socket_1,RE2,Sock Shop,socket,faultline,1
+re2ss_carts_socket_1,RE2,Sock Shop,socket,biggest spike,4
+re2ss_carts_socket_1,RE2,Sock Shop,socket,"biggest spike, robust",3
+re2ss_carts_socket_2,RE2,Sock Shop,socket,faultline,1
+re2ss_carts_socket_2,RE2,Sock Shop,socket,biggest spike,2
+re2ss_carts_socket_2,RE2,Sock Shop,socket,"biggest spike, robust",3
+re2ss_carts_socket_3,RE2,Sock Shop,socket,faultline,1
+re2ss_carts_socket_3,RE2,Sock Shop,socket,biggest spike,2
+re2ss_carts_socket_3,RE2,Sock Shop,socket,"biggest spike, robust",4
+re2ss_catalogue_cpu_1,RE2,Sock Shop,cpu,faultline,1
+re2ss_catalogue_cpu_1,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_catalogue_cpu_1,RE2,Sock Shop,cpu,"biggest spike, robust",4
+re2ss_catalogue_cpu_2,RE2,Sock Shop,cpu,faultline,1
+re2ss_catalogue_cpu_2,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_catalogue_cpu_2,RE2,Sock Shop,cpu,"biggest spike, robust",3
+re2ss_catalogue_cpu_3,RE2,Sock Shop,cpu,faultline,1
+re2ss_catalogue_cpu_3,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_catalogue_cpu_3,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_catalogue_delay_1,RE2,Sock Shop,delay,faultline,1
+re2ss_catalogue_delay_1,RE2,Sock Shop,delay,biggest spike,1
+re2ss_catalogue_delay_1,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_catalogue_delay_2,RE2,Sock Shop,delay,faultline,1
+re2ss_catalogue_delay_2,RE2,Sock Shop,delay,biggest spike,1
+re2ss_catalogue_delay_2,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_catalogue_delay_3,RE2,Sock Shop,delay,faultline,1
+re2ss_catalogue_delay_3,RE2,Sock Shop,delay,biggest spike,1
+re2ss_catalogue_delay_3,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_catalogue_disk_1,RE2,Sock Shop,disk,faultline,1
+re2ss_catalogue_disk_1,RE2,Sock Shop,disk,biggest spike,1
+re2ss_catalogue_disk_1,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_catalogue_disk_2,RE2,Sock Shop,disk,faultline,1
+re2ss_catalogue_disk_2,RE2,Sock Shop,disk,biggest spike,1
+re2ss_catalogue_disk_2,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_catalogue_disk_3,RE2,Sock Shop,disk,faultline,1
+re2ss_catalogue_disk_3,RE2,Sock Shop,disk,biggest spike,1
+re2ss_catalogue_disk_3,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_catalogue_loss_1,RE2,Sock Shop,loss,faultline,1
+re2ss_catalogue_loss_1,RE2,Sock Shop,loss,biggest spike,1
+re2ss_catalogue_loss_1,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_catalogue_loss_2,RE2,Sock Shop,loss,faultline,1
+re2ss_catalogue_loss_2,RE2,Sock Shop,loss,biggest spike,1
+re2ss_catalogue_loss_2,RE2,Sock Shop,loss,"biggest spike, robust",3
+re2ss_catalogue_loss_3,RE2,Sock Shop,loss,faultline,1
+re2ss_catalogue_loss_3,RE2,Sock Shop,loss,biggest spike,3
+re2ss_catalogue_loss_3,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_catalogue_mem_1,RE2,Sock Shop,mem,faultline,1
+re2ss_catalogue_mem_1,RE2,Sock Shop,mem,biggest spike,1
+re2ss_catalogue_mem_1,RE2,Sock Shop,mem,"biggest spike, robust",3
+re2ss_catalogue_mem_2,RE2,Sock Shop,mem,faultline,1
+re2ss_catalogue_mem_2,RE2,Sock Shop,mem,biggest spike,1
+re2ss_catalogue_mem_2,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_catalogue_mem_3,RE2,Sock Shop,mem,faultline,1
+re2ss_catalogue_mem_3,RE2,Sock Shop,mem,biggest spike,1
+re2ss_catalogue_mem_3,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_catalogue_socket_1,RE2,Sock Shop,socket,faultline,1
+re2ss_catalogue_socket_1,RE2,Sock Shop,socket,biggest spike,1
+re2ss_catalogue_socket_1,RE2,Sock Shop,socket,"biggest spike, robust",3
+re2ss_catalogue_socket_2,RE2,Sock Shop,socket,faultline,1
+re2ss_catalogue_socket_2,RE2,Sock Shop,socket,biggest spike,1
+re2ss_catalogue_socket_2,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_catalogue_socket_3,RE2,Sock Shop,socket,faultline,1
+re2ss_catalogue_socket_3,RE2,Sock Shop,socket,biggest spike,1
+re2ss_catalogue_socket_3,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_orders_cpu_1,RE2,Sock Shop,cpu,faultline,1
+re2ss_orders_cpu_1,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_orders_cpu_1,RE2,Sock Shop,cpu,"biggest spike, robust",4
+re2ss_orders_cpu_2,RE2,Sock Shop,cpu,faultline,1
+re2ss_orders_cpu_2,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_orders_cpu_2,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_orders_cpu_3,RE2,Sock Shop,cpu,faultline,1
+re2ss_orders_cpu_3,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_orders_cpu_3,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_orders_delay_1,RE2,Sock Shop,delay,faultline,4
+re2ss_orders_delay_1,RE2,Sock Shop,delay,biggest spike,6
+re2ss_orders_delay_1,RE2,Sock Shop,delay,"biggest spike, robust",8
+re2ss_orders_delay_2,RE2,Sock Shop,delay,faultline,1
+re2ss_orders_delay_2,RE2,Sock Shop,delay,biggest spike,3
+re2ss_orders_delay_2,RE2,Sock Shop,delay,"biggest spike, robust",4
+re2ss_orders_delay_3,RE2,Sock Shop,delay,faultline,1
+re2ss_orders_delay_3,RE2,Sock Shop,delay,biggest spike,1
+re2ss_orders_delay_3,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_orders_disk_1,RE2,Sock Shop,disk,faultline,1
+re2ss_orders_disk_1,RE2,Sock Shop,disk,biggest spike,6
+re2ss_orders_disk_1,RE2,Sock Shop,disk,"biggest spike, robust",8
+re2ss_orders_disk_2,RE2,Sock Shop,disk,faultline,1
+re2ss_orders_disk_2,RE2,Sock Shop,disk,biggest spike,1
+re2ss_orders_disk_2,RE2,Sock Shop,disk,"biggest spike, robust",2
+re2ss_orders_disk_3,RE2,Sock Shop,disk,faultline,1
+re2ss_orders_disk_3,RE2,Sock Shop,disk,biggest spike,1
+re2ss_orders_disk_3,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_orders_loss_1,RE2,Sock Shop,loss,faultline,1
+re2ss_orders_loss_1,RE2,Sock Shop,loss,biggest spike,1
+re2ss_orders_loss_1,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_orders_loss_2,RE2,Sock Shop,loss,faultline,1
+re2ss_orders_loss_2,RE2,Sock Shop,loss,biggest spike,1
+re2ss_orders_loss_2,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_orders_loss_3,RE2,Sock Shop,loss,faultline,1
+re2ss_orders_loss_3,RE2,Sock Shop,loss,biggest spike,1
+re2ss_orders_loss_3,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_orders_mem_1,RE2,Sock Shop,mem,faultline,1
+re2ss_orders_mem_1,RE2,Sock Shop,mem,biggest spike,1
+re2ss_orders_mem_1,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_orders_mem_2,RE2,Sock Shop,mem,faultline,1
+re2ss_orders_mem_2,RE2,Sock Shop,mem,biggest spike,1
+re2ss_orders_mem_2,RE2,Sock Shop,mem,"biggest spike, robust",3
+re2ss_orders_mem_3,RE2,Sock Shop,mem,faultline,1
+re2ss_orders_mem_3,RE2,Sock Shop,mem,biggest spike,1
+re2ss_orders_mem_3,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_orders_socket_1,RE2,Sock Shop,socket,faultline,1
+re2ss_orders_socket_1,RE2,Sock Shop,socket,biggest spike,4
+re2ss_orders_socket_1,RE2,Sock Shop,socket,"biggest spike, robust",6
+re2ss_orders_socket_2,RE2,Sock Shop,socket,faultline,1
+re2ss_orders_socket_2,RE2,Sock Shop,socket,biggest spike,1
+re2ss_orders_socket_2,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_orders_socket_3,RE2,Sock Shop,socket,faultline,1
+re2ss_orders_socket_3,RE2,Sock Shop,socket,biggest spike,1
+re2ss_orders_socket_3,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_payment_cpu_1,RE2,Sock Shop,cpu,faultline,1
+re2ss_payment_cpu_1,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_payment_cpu_1,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_payment_cpu_2,RE2,Sock Shop,cpu,faultline,1
+re2ss_payment_cpu_2,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_payment_cpu_2,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_payment_cpu_3,RE2,Sock Shop,cpu,faultline,1
+re2ss_payment_cpu_3,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_payment_cpu_3,RE2,Sock Shop,cpu,"biggest spike, robust",2
+re2ss_payment_delay_1,RE2,Sock Shop,delay,faultline,1
+re2ss_payment_delay_1,RE2,Sock Shop,delay,biggest spike,1
+re2ss_payment_delay_1,RE2,Sock Shop,delay,"biggest spike, robust",3
+re2ss_payment_delay_2,RE2,Sock Shop,delay,faultline,1
+re2ss_payment_delay_2,RE2,Sock Shop,delay,biggest spike,1
+re2ss_payment_delay_2,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_payment_delay_3,RE2,Sock Shop,delay,faultline,1
+re2ss_payment_delay_3,RE2,Sock Shop,delay,biggest spike,1
+re2ss_payment_delay_3,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_payment_disk_1,RE2,Sock Shop,disk,faultline,1
+re2ss_payment_disk_1,RE2,Sock Shop,disk,biggest spike,1
+re2ss_payment_disk_1,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_payment_disk_2,RE2,Sock Shop,disk,faultline,1
+re2ss_payment_disk_2,RE2,Sock Shop,disk,biggest spike,1
+re2ss_payment_disk_2,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_payment_disk_3,RE2,Sock Shop,disk,faultline,1
+re2ss_payment_disk_3,RE2,Sock Shop,disk,biggest spike,1
+re2ss_payment_disk_3,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_payment_loss_1,RE2,Sock Shop,loss,faultline,3
+re2ss_payment_loss_1,RE2,Sock Shop,loss,biggest spike,1
+re2ss_payment_loss_1,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_payment_loss_2,RE2,Sock Shop,loss,faultline,1
+re2ss_payment_loss_2,RE2,Sock Shop,loss,biggest spike,1
+re2ss_payment_loss_2,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_payment_loss_3,RE2,Sock Shop,loss,faultline,3
+re2ss_payment_loss_3,RE2,Sock Shop,loss,biggest spike,1
+re2ss_payment_loss_3,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_payment_mem_1,RE2,Sock Shop,mem,faultline,1
+re2ss_payment_mem_1,RE2,Sock Shop,mem,biggest spike,1
+re2ss_payment_mem_1,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_payment_mem_2,RE2,Sock Shop,mem,faultline,1
+re2ss_payment_mem_2,RE2,Sock Shop,mem,biggest spike,1
+re2ss_payment_mem_2,RE2,Sock Shop,mem,"biggest spike, robust",1
+re2ss_payment_mem_3,RE2,Sock Shop,mem,faultline,1
+re2ss_payment_mem_3,RE2,Sock Shop,mem,biggest spike,1
+re2ss_payment_mem_3,RE2,Sock Shop,mem,"biggest spike, robust",1
+re2ss_payment_socket_1,RE2,Sock Shop,socket,faultline,1
+re2ss_payment_socket_1,RE2,Sock Shop,socket,biggest spike,1
+re2ss_payment_socket_1,RE2,Sock Shop,socket,"biggest spike, robust",4
+re2ss_payment_socket_2,RE2,Sock Shop,socket,faultline,1
+re2ss_payment_socket_2,RE2,Sock Shop,socket,biggest spike,1
+re2ss_payment_socket_2,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_payment_socket_3,RE2,Sock Shop,socket,faultline,1
+re2ss_payment_socket_3,RE2,Sock Shop,socket,biggest spike,1
+re2ss_payment_socket_3,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2ss_user_cpu_1,RE2,Sock Shop,cpu,faultline,1
+re2ss_user_cpu_1,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_user_cpu_1,RE2,Sock Shop,cpu,"biggest spike, robust",3
+re2ss_user_cpu_2,RE2,Sock Shop,cpu,faultline,1
+re2ss_user_cpu_2,RE2,Sock Shop,cpu,biggest spike,2
+re2ss_user_cpu_2,RE2,Sock Shop,cpu,"biggest spike, robust",4
+re2ss_user_cpu_3,RE2,Sock Shop,cpu,faultline,1
+re2ss_user_cpu_3,RE2,Sock Shop,cpu,biggest spike,1
+re2ss_user_cpu_3,RE2,Sock Shop,cpu,"biggest spike, robust",3
+re2ss_user_delay_1,RE2,Sock Shop,delay,faultline,1
+re2ss_user_delay_1,RE2,Sock Shop,delay,biggest spike,1
+re2ss_user_delay_1,RE2,Sock Shop,delay,"biggest spike, robust",3
+re2ss_user_delay_2,RE2,Sock Shop,delay,faultline,1
+re2ss_user_delay_2,RE2,Sock Shop,delay,biggest spike,1
+re2ss_user_delay_2,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_user_delay_3,RE2,Sock Shop,delay,faultline,1
+re2ss_user_delay_3,RE2,Sock Shop,delay,biggest spike,1
+re2ss_user_delay_3,RE2,Sock Shop,delay,"biggest spike, robust",2
+re2ss_user_disk_1,RE2,Sock Shop,disk,faultline,1
+re2ss_user_disk_1,RE2,Sock Shop,disk,biggest spike,1
+re2ss_user_disk_1,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_user_disk_2,RE2,Sock Shop,disk,faultline,1
+re2ss_user_disk_2,RE2,Sock Shop,disk,biggest spike,1
+re2ss_user_disk_2,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_user_disk_3,RE2,Sock Shop,disk,faultline,1
+re2ss_user_disk_3,RE2,Sock Shop,disk,biggest spike,1
+re2ss_user_disk_3,RE2,Sock Shop,disk,"biggest spike, robust",1
+re2ss_user_loss_1,RE2,Sock Shop,loss,faultline,1
+re2ss_user_loss_1,RE2,Sock Shop,loss,biggest spike,1
+re2ss_user_loss_1,RE2,Sock Shop,loss,"biggest spike, robust",2
+re2ss_user_loss_2,RE2,Sock Shop,loss,faultline,1
+re2ss_user_loss_2,RE2,Sock Shop,loss,biggest spike,1
+re2ss_user_loss_2,RE2,Sock Shop,loss,"biggest spike, robust",3
+re2ss_user_loss_3,RE2,Sock Shop,loss,faultline,1
+re2ss_user_loss_3,RE2,Sock Shop,loss,biggest spike,1
+re2ss_user_loss_3,RE2,Sock Shop,loss,"biggest spike, robust",3
+re2ss_user_mem_1,RE2,Sock Shop,mem,faultline,1
+re2ss_user_mem_1,RE2,Sock Shop,mem,biggest spike,1
+re2ss_user_mem_1,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_user_mem_2,RE2,Sock Shop,mem,faultline,1
+re2ss_user_mem_2,RE2,Sock Shop,mem,biggest spike,1
+re2ss_user_mem_2,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_user_mem_3,RE2,Sock Shop,mem,faultline,1
+re2ss_user_mem_3,RE2,Sock Shop,mem,biggest spike,1
+re2ss_user_mem_3,RE2,Sock Shop,mem,"biggest spike, robust",2
+re2ss_user_socket_1,RE2,Sock Shop,socket,faultline,1
+re2ss_user_socket_1,RE2,Sock Shop,socket,biggest spike,1
+re2ss_user_socket_1,RE2,Sock Shop,socket,"biggest spike, robust",3
+re2ss_user_socket_2,RE2,Sock Shop,socket,faultline,1
+re2ss_user_socket_2,RE2,Sock Shop,socket,biggest spike,1
+re2ss_user_socket_2,RE2,Sock Shop,socket,"biggest spike, robust",3
+re2ss_user_socket_3,RE2,Sock Shop,socket,faultline,1
+re2ss_user_socket_3,RE2,Sock Shop,socket,biggest spike,1
+re2ss_user_socket_3,RE2,Sock Shop,socket,"biggest spike, robust",2
+re2tt_ts-auth-service_cpu_1,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-auth-service_cpu_1,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-auth-service_cpu_1,RE2,Train Ticket,cpu,"biggest spike, robust",3
+re2tt_ts-auth-service_cpu_2,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-auth-service_cpu_2,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-auth-service_cpu_2,RE2,Train Ticket,cpu,"biggest spike, robust",5
+re2tt_ts-auth-service_cpu_3,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-auth-service_cpu_3,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-auth-service_cpu_3,RE2,Train Ticket,cpu,"biggest spike, robust",5
+re2tt_ts-auth-service_delay_1,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-auth-service_delay_1,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-auth-service_delay_1,RE2,Train Ticket,delay,"biggest spike, robust",6
+re2tt_ts-auth-service_delay_2,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-auth-service_delay_2,RE2,Train Ticket,delay,biggest spike,15
+re2tt_ts-auth-service_delay_2,RE2,Train Ticket,delay,"biggest spike, robust",17
+re2tt_ts-auth-service_delay_3,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-auth-service_delay_3,RE2,Train Ticket,delay,biggest spike,4
+re2tt_ts-auth-service_delay_3,RE2,Train Ticket,delay,"biggest spike, robust",10
+re2tt_ts-auth-service_disk_1,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-auth-service_disk_1,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-auth-service_disk_1,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-auth-service_disk_2,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-auth-service_disk_2,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-auth-service_disk_2,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-auth-service_disk_3,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-auth-service_disk_3,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-auth-service_disk_3,RE2,Train Ticket,disk,"biggest spike, robust",2
+re2tt_ts-auth-service_loss_1,RE2,Train Ticket,loss,faultline,6
+re2tt_ts-auth-service_loss_1,RE2,Train Ticket,loss,biggest spike,3
+re2tt_ts-auth-service_loss_1,RE2,Train Ticket,loss,"biggest spike, robust",4
+re2tt_ts-auth-service_loss_2,RE2,Train Ticket,loss,faultline,8
+re2tt_ts-auth-service_loss_2,RE2,Train Ticket,loss,biggest spike,26
+re2tt_ts-auth-service_loss_2,RE2,Train Ticket,loss,"biggest spike, robust",48
+re2tt_ts-auth-service_loss_3,RE2,Train Ticket,loss,faultline,5
+re2tt_ts-auth-service_loss_3,RE2,Train Ticket,loss,biggest spike,28
+re2tt_ts-auth-service_loss_3,RE2,Train Ticket,loss,"biggest spike, robust",22
+re2tt_ts-auth-service_mem_1,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-auth-service_mem_1,RE2,Train Ticket,mem,biggest spike,2
+re2tt_ts-auth-service_mem_1,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-auth-service_mem_2,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-auth-service_mem_2,RE2,Train Ticket,mem,biggest spike,4
+re2tt_ts-auth-service_mem_2,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-auth-service_mem_3,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-auth-service_mem_3,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-auth-service_mem_3,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-auth-service_socket_1,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-auth-service_socket_1,RE2,Train Ticket,socket,biggest spike,2
+re2tt_ts-auth-service_socket_1,RE2,Train Ticket,socket,"biggest spike, robust",1
+re2tt_ts-auth-service_socket_2,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-auth-service_socket_2,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-auth-service_socket_2,RE2,Train Ticket,socket,"biggest spike, robust",4
+re2tt_ts-auth-service_socket_3,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-auth-service_socket_3,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-auth-service_socket_3,RE2,Train Ticket,socket,"biggest spike, robust",3
+re2tt_ts-order-service_cpu_1,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-order-service_cpu_1,RE2,Train Ticket,cpu,biggest spike,4
+re2tt_ts-order-service_cpu_1,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-order-service_cpu_2,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-order-service_cpu_2,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-order-service_cpu_2,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-order-service_cpu_3,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-order-service_cpu_3,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-order-service_cpu_3,RE2,Train Ticket,cpu,"biggest spike, robust",2
+re2tt_ts-order-service_delay_1,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-order-service_delay_1,RE2,Train Ticket,delay,biggest spike,3
+re2tt_ts-order-service_delay_1,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-order-service_delay_2,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-order-service_delay_2,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-order-service_delay_2,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-order-service_delay_3,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-order-service_delay_3,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-order-service_delay_3,RE2,Train Ticket,delay,"biggest spike, robust",1
+re2tt_ts-order-service_disk_1,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-order-service_disk_1,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-order-service_disk_1,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-order-service_disk_2,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-order-service_disk_2,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-order-service_disk_2,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-order-service_disk_3,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-order-service_disk_3,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-order-service_disk_3,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-order-service_loss_1,RE2,Train Ticket,loss,faultline,6
+re2tt_ts-order-service_loss_1,RE2,Train Ticket,loss,biggest spike,6
+re2tt_ts-order-service_loss_1,RE2,Train Ticket,loss,"biggest spike, robust",8
+re2tt_ts-order-service_loss_2,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-order-service_loss_2,RE2,Train Ticket,loss,biggest spike,1
+re2tt_ts-order-service_loss_2,RE2,Train Ticket,loss,"biggest spike, robust",1
+re2tt_ts-order-service_loss_3,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-order-service_loss_3,RE2,Train Ticket,loss,biggest spike,1
+re2tt_ts-order-service_loss_3,RE2,Train Ticket,loss,"biggest spike, robust",2
+re2tt_ts-order-service_mem_1,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-order-service_mem_1,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-order-service_mem_1,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-order-service_mem_2,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-order-service_mem_2,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-order-service_mem_2,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-order-service_mem_3,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-order-service_mem_3,RE2,Train Ticket,mem,biggest spike,2
+re2tt_ts-order-service_mem_3,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-order-service_socket_1,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-order-service_socket_1,RE2,Train Ticket,socket,biggest spike,4
+re2tt_ts-order-service_socket_1,RE2,Train Ticket,socket,"biggest spike, robust",2
+re2tt_ts-order-service_socket_2,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-order-service_socket_2,RE2,Train Ticket,socket,biggest spike,3
+re2tt_ts-order-service_socket_2,RE2,Train Ticket,socket,"biggest spike, robust",2
+re2tt_ts-order-service_socket_3,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-order-service_socket_3,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-order-service_socket_3,RE2,Train Ticket,socket,"biggest spike, robust",1
+re2tt_ts-route-service_cpu_1,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-route-service_cpu_1,RE2,Train Ticket,cpu,biggest spike,3
+re2tt_ts-route-service_cpu_1,RE2,Train Ticket,cpu,"biggest spike, robust",4
+re2tt_ts-route-service_cpu_2,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-route-service_cpu_2,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-route-service_cpu_2,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-route-service_cpu_3,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-route-service_cpu_3,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-route-service_cpu_3,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-route-service_delay_1,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-route-service_delay_1,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-route-service_delay_1,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-route-service_delay_2,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-route-service_delay_2,RE2,Train Ticket,delay,biggest spike,2
+re2tt_ts-route-service_delay_2,RE2,Train Ticket,delay,"biggest spike, robust",3
+re2tt_ts-route-service_delay_3,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-route-service_delay_3,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-route-service_delay_3,RE2,Train Ticket,delay,"biggest spike, robust",1
+re2tt_ts-route-service_disk_1,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-route-service_disk_1,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-route-service_disk_1,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-route-service_disk_2,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-route-service_disk_2,RE2,Train Ticket,disk,biggest spike,2
+re2tt_ts-route-service_disk_2,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-route-service_disk_3,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-route-service_disk_3,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-route-service_disk_3,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-route-service_loss_1,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-route-service_loss_1,RE2,Train Ticket,loss,biggest spike,3
+re2tt_ts-route-service_loss_1,RE2,Train Ticket,loss,"biggest spike, robust",5
+re2tt_ts-route-service_loss_2,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-route-service_loss_2,RE2,Train Ticket,loss,biggest spike,2
+re2tt_ts-route-service_loss_2,RE2,Train Ticket,loss,"biggest spike, robust",5
+re2tt_ts-route-service_loss_3,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-route-service_loss_3,RE2,Train Ticket,loss,biggest spike,5
+re2tt_ts-route-service_loss_3,RE2,Train Ticket,loss,"biggest spike, robust",1
+re2tt_ts-route-service_mem_1,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-route-service_mem_1,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-route-service_mem_1,RE2,Train Ticket,mem,"biggest spike, robust",3
+re2tt_ts-route-service_mem_2,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-route-service_mem_2,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-route-service_mem_2,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-route-service_mem_3,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-route-service_mem_3,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-route-service_mem_3,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-route-service_socket_1,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-route-service_socket_1,RE2,Train Ticket,socket,biggest spike,2
+re2tt_ts-route-service_socket_1,RE2,Train Ticket,socket,"biggest spike, robust",5
+re2tt_ts-route-service_socket_2,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-route-service_socket_2,RE2,Train Ticket,socket,biggest spike,6
+re2tt_ts-route-service_socket_2,RE2,Train Ticket,socket,"biggest spike, robust",1
+re2tt_ts-route-service_socket_3,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-route-service_socket_3,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-route-service_socket_3,RE2,Train Ticket,socket,"biggest spike, robust",1
+re2tt_ts-train-service_cpu_1,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-train-service_cpu_1,RE2,Train Ticket,cpu,biggest spike,1
+re2tt_ts-train-service_cpu_1,RE2,Train Ticket,cpu,"biggest spike, robust",6
+re2tt_ts-train-service_cpu_2,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-train-service_cpu_2,RE2,Train Ticket,cpu,biggest spike,2
+re2tt_ts-train-service_cpu_2,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-train-service_cpu_3,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-train-service_cpu_3,RE2,Train Ticket,cpu,biggest spike,2
+re2tt_ts-train-service_cpu_3,RE2,Train Ticket,cpu,"biggest spike, robust",2
+re2tt_ts-train-service_delay_1,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-train-service_delay_1,RE2,Train Ticket,delay,biggest spike,3
+re2tt_ts-train-service_delay_1,RE2,Train Ticket,delay,"biggest spike, robust",1
+re2tt_ts-train-service_delay_2,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-train-service_delay_2,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-train-service_delay_2,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-train-service_delay_3,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-train-service_delay_3,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-train-service_delay_3,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-train-service_disk_1,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-train-service_disk_1,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-train-service_disk_1,RE2,Train Ticket,disk,"biggest spike, robust",2
+re2tt_ts-train-service_disk_2,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-train-service_disk_2,RE2,Train Ticket,disk,biggest spike,2
+re2tt_ts-train-service_disk_2,RE2,Train Ticket,disk,"biggest spike, robust",2
+re2tt_ts-train-service_disk_3,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-train-service_disk_3,RE2,Train Ticket,disk,biggest spike,2
+re2tt_ts-train-service_disk_3,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-train-service_loss_1,RE2,Train Ticket,loss,faultline,1
+re2tt_ts-train-service_loss_1,RE2,Train Ticket,loss,biggest spike,3
+re2tt_ts-train-service_loss_1,RE2,Train Ticket,loss,"biggest spike, robust",2
+re2tt_ts-train-service_loss_2,RE2,Train Ticket,loss,faultline,2
+re2tt_ts-train-service_loss_2,RE2,Train Ticket,loss,biggest spike,1
+re2tt_ts-train-service_loss_2,RE2,Train Ticket,loss,"biggest spike, robust",2
+re2tt_ts-train-service_loss_3,RE2,Train Ticket,loss,faultline,2
+re2tt_ts-train-service_loss_3,RE2,Train Ticket,loss,biggest spike,1
+re2tt_ts-train-service_loss_3,RE2,Train Ticket,loss,"biggest spike, robust",5
+re2tt_ts-train-service_mem_1,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-train-service_mem_1,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-train-service_mem_1,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-train-service_mem_2,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-train-service_mem_2,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-train-service_mem_2,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-train-service_mem_3,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-train-service_mem_3,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-train-service_mem_3,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-train-service_socket_1,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-train-service_socket_1,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-train-service_socket_1,RE2,Train Ticket,socket,"biggest spike, robust",7
+re2tt_ts-train-service_socket_2,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-train-service_socket_2,RE2,Train Ticket,socket,biggest spike,2
+re2tt_ts-train-service_socket_2,RE2,Train Ticket,socket,"biggest spike, robust",3
+re2tt_ts-train-service_socket_3,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-train-service_socket_3,RE2,Train Ticket,socket,biggest spike,2
+re2tt_ts-train-service_socket_3,RE2,Train Ticket,socket,"biggest spike, robust",2
+re2tt_ts-travel-service_cpu_1,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-travel-service_cpu_1,RE2,Train Ticket,cpu,biggest spike,9
+re2tt_ts-travel-service_cpu_1,RE2,Train Ticket,cpu,"biggest spike, robust",1
+re2tt_ts-travel-service_cpu_2,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-travel-service_cpu_2,RE2,Train Ticket,cpu,biggest spike,2
+re2tt_ts-travel-service_cpu_2,RE2,Train Ticket,cpu,"biggest spike, robust",3
+re2tt_ts-travel-service_cpu_3,RE2,Train Ticket,cpu,faultline,1
+re2tt_ts-travel-service_cpu_3,RE2,Train Ticket,cpu,biggest spike,2
+re2tt_ts-travel-service_cpu_3,RE2,Train Ticket,cpu,"biggest spike, robust",2
+re2tt_ts-travel-service_delay_1,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-travel-service_delay_1,RE2,Train Ticket,delay,biggest spike,4
+re2tt_ts-travel-service_delay_1,RE2,Train Ticket,delay,"biggest spike, robust",10
+re2tt_ts-travel-service_delay_2,RE2,Train Ticket,delay,faultline,2
+re2tt_ts-travel-service_delay_2,RE2,Train Ticket,delay,biggest spike,2
+re2tt_ts-travel-service_delay_2,RE2,Train Ticket,delay,"biggest spike, robust",2
+re2tt_ts-travel-service_delay_3,RE2,Train Ticket,delay,faultline,1
+re2tt_ts-travel-service_delay_3,RE2,Train Ticket,delay,biggest spike,1
+re2tt_ts-travel-service_delay_3,RE2,Train Ticket,delay,"biggest spike, robust",1
+re2tt_ts-travel-service_disk_1,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-travel-service_disk_1,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-travel-service_disk_1,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-travel-service_disk_2,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-travel-service_disk_2,RE2,Train Ticket,disk,biggest spike,1
+re2tt_ts-travel-service_disk_2,RE2,Train Ticket,disk,"biggest spike, robust",1
+re2tt_ts-travel-service_disk_3,RE2,Train Ticket,disk,faultline,1
+re2tt_ts-travel-service_disk_3,RE2,Train Ticket,disk,biggest spike,2
+re2tt_ts-travel-service_disk_3,RE2,Train Ticket,disk,"biggest spike, robust",2
+re2tt_ts-travel-service_loss_1,RE2,Train Ticket,loss,faultline,4
+re2tt_ts-travel-service_loss_1,RE2,Train Ticket,loss,biggest spike,15
+re2tt_ts-travel-service_loss_1,RE2,Train Ticket,loss,"biggest spike, robust",27
+re2tt_ts-travel-service_loss_2,RE2,Train Ticket,loss,faultline,4
+re2tt_ts-travel-service_loss_2,RE2,Train Ticket,loss,biggest spike,8
+re2tt_ts-travel-service_loss_2,RE2,Train Ticket,loss,"biggest spike, robust",20
+re2tt_ts-travel-service_loss_3,RE2,Train Ticket,loss,faultline,4
+re2tt_ts-travel-service_loss_3,RE2,Train Ticket,loss,biggest spike,2
+re2tt_ts-travel-service_loss_3,RE2,Train Ticket,loss,"biggest spike, robust",3
+re2tt_ts-travel-service_mem_1,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-travel-service_mem_1,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-travel-service_mem_1,RE2,Train Ticket,mem,"biggest spike, robust",2
+re2tt_ts-travel-service_mem_2,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-travel-service_mem_2,RE2,Train Ticket,mem,biggest spike,2
+re2tt_ts-travel-service_mem_2,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-travel-service_mem_3,RE2,Train Ticket,mem,faultline,1
+re2tt_ts-travel-service_mem_3,RE2,Train Ticket,mem,biggest spike,1
+re2tt_ts-travel-service_mem_3,RE2,Train Ticket,mem,"biggest spike, robust",1
+re2tt_ts-travel-service_socket_1,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-travel-service_socket_1,RE2,Train Ticket,socket,biggest spike,2
+re2tt_ts-travel-service_socket_1,RE2,Train Ticket,socket,"biggest spike, robust",4
+re2tt_ts-travel-service_socket_2,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-travel-service_socket_2,RE2,Train Ticket,socket,biggest spike,11
+re2tt_ts-travel-service_socket_2,RE2,Train Ticket,socket,"biggest spike, robust",1
+re2tt_ts-travel-service_socket_3,RE2,Train Ticket,socket,faultline,1
+re2tt_ts-travel-service_socket_3,RE2,Train Ticket,socket,biggest spike,1
+re2tt_ts-travel-service_socket_3,RE2,Train Ticket,socket,"biggest spike, robust",2
+re3ob_adservice_f3_1,RE3,Online Boutique,f3,faultline,1
+re3ob_adservice_f3_1,RE3,Online Boutique,f3,biggest spike,1
+re3ob_adservice_f3_1,RE3,Online Boutique,f3,"biggest spike, robust",2
+re3ob_adservice_f3_2,RE3,Online Boutique,f3,faultline,1
+re3ob_adservice_f3_2,RE3,Online Boutique,f3,biggest spike,1
+re3ob_adservice_f3_2,RE3,Online Boutique,f3,"biggest spike, robust",2
+re3ob_adservice_f3_3,RE3,Online Boutique,f3,faultline,1
+re3ob_adservice_f3_3,RE3,Online Boutique,f3,biggest spike,1
+re3ob_adservice_f3_3,RE3,Online Boutique,f3,"biggest spike, robust",2
+re3ob_adservice_f4_1,RE3,Online Boutique,f4,faultline,1
+re3ob_adservice_f4_1,RE3,Online Boutique,f4,biggest spike,1
+re3ob_adservice_f4_1,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_adservice_f4_2,RE3,Online Boutique,f4,faultline,1
+re3ob_adservice_f4_2,RE3,Online Boutique,f4,biggest spike,1
+re3ob_adservice_f4_2,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_adservice_f4_3,RE3,Online Boutique,f4,faultline,1
+re3ob_adservice_f4_3,RE3,Online Boutique,f4,biggest spike,1
+re3ob_adservice_f4_3,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_adservice_f5_1,RE3,Online Boutique,f5,faultline,1
+re3ob_adservice_f5_1,RE3,Online Boutique,f5,biggest spike,1
+re3ob_adservice_f5_1,RE3,Online Boutique,f5,"biggest spike, robust",2
+re3ob_adservice_f5_2,RE3,Online Boutique,f5,faultline,1
+re3ob_adservice_f5_2,RE3,Online Boutique,f5,biggest spike,1
+re3ob_adservice_f5_2,RE3,Online Boutique,f5,"biggest spike, robust",2
+re3ob_adservice_f5_3,RE3,Online Boutique,f5,faultline,1
+re3ob_adservice_f5_3,RE3,Online Boutique,f5,biggest spike,1
+re3ob_adservice_f5_3,RE3,Online Boutique,f5,"biggest spike, robust",2
+re3ob_cartservice_f1_1,RE3,Online Boutique,f1,faultline,3
+re3ob_cartservice_f1_1,RE3,Online Boutique,f1,biggest spike,1
+re3ob_cartservice_f1_1,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_cartservice_f1_2,RE3,Online Boutique,f1,faultline,3
+re3ob_cartservice_f1_2,RE3,Online Boutique,f1,biggest spike,1
+re3ob_cartservice_f1_2,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_cartservice_f1_3,RE3,Online Boutique,f1,faultline,3
+re3ob_cartservice_f1_3,RE3,Online Boutique,f1,biggest spike,1
+re3ob_cartservice_f1_3,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_currencyservice_f1_1,RE3,Online Boutique,f1,faultline,3
+re3ob_currencyservice_f1_1,RE3,Online Boutique,f1,biggest spike,3
+re3ob_currencyservice_f1_1,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_currencyservice_f1_2,RE3,Online Boutique,f1,faultline,2
+re3ob_currencyservice_f1_2,RE3,Online Boutique,f1,biggest spike,3
+re3ob_currencyservice_f1_2,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_currencyservice_f1_3,RE3,Online Boutique,f1,faultline,3
+re3ob_currencyservice_f1_3,RE3,Online Boutique,f1,biggest spike,3
+re3ob_currencyservice_f1_3,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_emailservice_f1_1,RE3,Online Boutique,f1,faultline,1
+re3ob_emailservice_f1_1,RE3,Online Boutique,f1,biggest spike,1
+re3ob_emailservice_f1_1,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_emailservice_f1_2,RE3,Online Boutique,f1,faultline,1
+re3ob_emailservice_f1_2,RE3,Online Boutique,f1,biggest spike,1
+re3ob_emailservice_f1_2,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_emailservice_f1_3,RE3,Online Boutique,f1,faultline,1
+re3ob_emailservice_f1_3,RE3,Online Boutique,f1,biggest spike,1
+re3ob_emailservice_f1_3,RE3,Online Boutique,f1,"biggest spike, robust",2
+re3ob_emailservice_f2_1,RE3,Online Boutique,f2,faultline,1
+re3ob_emailservice_f2_1,RE3,Online Boutique,f2,biggest spike,1
+re3ob_emailservice_f2_1,RE3,Online Boutique,f2,"biggest spike, robust",2
+re3ob_emailservice_f2_2,RE3,Online Boutique,f2,faultline,1
+re3ob_emailservice_f2_2,RE3,Online Boutique,f2,biggest spike,1
+re3ob_emailservice_f2_2,RE3,Online Boutique,f2,"biggest spike, robust",2
+re3ob_emailservice_f2_3,RE3,Online Boutique,f2,faultline,1
+re3ob_emailservice_f2_3,RE3,Online Boutique,f2,biggest spike,1
+re3ob_emailservice_f2_3,RE3,Online Boutique,f2,"biggest spike, robust",3
+re3ob_emailservice_f3_1,RE3,Online Boutique,f3,faultline,1
+re3ob_emailservice_f3_1,RE3,Online Boutique,f3,biggest spike,1
+re3ob_emailservice_f3_1,RE3,Online Boutique,f3,"biggest spike, robust",1
+re3ob_emailservice_f3_2,RE3,Online Boutique,f3,faultline,1
+re3ob_emailservice_f3_2,RE3,Online Boutique,f3,biggest spike,1
+re3ob_emailservice_f3_2,RE3,Online Boutique,f3,"biggest spike, robust",2
+re3ob_emailservice_f3_3,RE3,Online Boutique,f3,faultline,1
+re3ob_emailservice_f3_3,RE3,Online Boutique,f3,biggest spike,1
+re3ob_emailservice_f3_3,RE3,Online Boutique,f3,"biggest spike, robust",2
+re3ob_emailservice_f4_1,RE3,Online Boutique,f4,faultline,2
+re3ob_emailservice_f4_1,RE3,Online Boutique,f4,biggest spike,1
+re3ob_emailservice_f4_1,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_emailservice_f4_2,RE3,Online Boutique,f4,faultline,1
+re3ob_emailservice_f4_2,RE3,Online Boutique,f4,biggest spike,1
+re3ob_emailservice_f4_2,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_emailservice_f4_3,RE3,Online Boutique,f4,faultline,1
+re3ob_emailservice_f4_3,RE3,Online Boutique,f4,biggest spike,1
+re3ob_emailservice_f4_3,RE3,Online Boutique,f4,"biggest spike, robust",2
+re3ob_emailservice_f5_1,RE3,Online Boutique,f5,faultline,1
+re3ob_emailservice_f5_1,RE3,Online Boutique,f5,biggest spike,1
+re3ob_emailservice_f5_1,RE3,Online Boutique,f5,"biggest spike, robust",7
+re3ob_emailservice_f5_2,RE3,Online Boutique,f5,faultline,1
+re3ob_emailservice_f5_2,RE3,Online Boutique,f5,biggest spike,1
+re3ob_emailservice_f5_2,RE3,Online Boutique,f5,"biggest spike, robust",8
+re3ob_emailservice_f5_3,RE3,Online Boutique,f5,faultline,1
+re3ob_emailservice_f5_3,RE3,Online Boutique,f5,biggest spike,1
+re3ob_emailservice_f5_3,RE3,Online Boutique,f5,"biggest spike, robust",8
+re3ss_carts_f1_1,RE3,Sock Shop,f1,faultline,1
+re3ss_carts_f1_1,RE3,Sock Shop,f1,biggest spike,1
+re3ss_carts_f1_1,RE3,Sock Shop,f1,"biggest spike, robust",2
+re3ss_carts_f1_2,RE3,Sock Shop,f1,faultline,1
+re3ss_carts_f1_2,RE3,Sock Shop,f1,biggest spike,3
+re3ss_carts_f1_2,RE3,Sock Shop,f1,"biggest spike, robust",2
+re3ss_carts_f1_3,RE3,Sock Shop,f1,faultline,1
+re3ss_carts_f1_3,RE3,Sock Shop,f1,biggest spike,1
+re3ss_carts_f1_3,RE3,Sock Shop,f1,"biggest spike, robust",1
+re3ss_carts_f1_4,RE3,Sock Shop,f1,faultline,1
+re3ss_carts_f1_4,RE3,Sock Shop,f1,biggest spike,1
+re3ss_carts_f1_4,RE3,Sock Shop,f1,"biggest spike, robust",1
+re3ss_carts_f3_1,RE3,Sock Shop,f3,faultline,1
+re3ss_carts_f3_1,RE3,Sock Shop,f3,biggest spike,5
+re3ss_carts_f3_1,RE3,Sock Shop,f3,"biggest spike, robust",9
+re3ss_carts_f3_2,RE3,Sock Shop,f3,faultline,1
+re3ss_carts_f3_2,RE3,Sock Shop,f3,biggest spike,4
+re3ss_carts_f3_2,RE3,Sock Shop,f3,"biggest spike, robust",4
+re3ss_carts_f3_3,RE3,Sock Shop,f3,faultline,1
+re3ss_carts_f3_3,RE3,Sock Shop,f3,biggest spike,1
+re3ss_carts_f3_3,RE3,Sock Shop,f3,"biggest spike, robust",1
+re3ss_carts_f3_4,RE3,Sock Shop,f3,faultline,3
+re3ss_carts_f3_4,RE3,Sock Shop,f3,biggest spike,1
+re3ss_carts_f3_4,RE3,Sock Shop,f3,"biggest spike, robust",1
+re3ss_carts_f4_1,RE3,Sock Shop,f4,faultline,2
+re3ss_carts_f4_1,RE3,Sock Shop,f4,biggest spike,2
+re3ss_carts_f4_1,RE3,Sock Shop,f4,"biggest spike, robust",5
+re3ss_carts_f4_2,RE3,Sock Shop,f4,faultline,1
+re3ss_carts_f4_2,RE3,Sock Shop,f4,biggest spike,2
+re3ss_carts_f4_2,RE3,Sock Shop,f4,"biggest spike, robust",3
+re3ss_carts_f4_3,RE3,Sock Shop,f4,faultline,2
+re3ss_carts_f4_3,RE3,Sock Shop,f4,biggest spike,1
+re3ss_carts_f4_3,RE3,Sock Shop,f4,"biggest spike, robust",1
+re3ss_carts_f4_4,RE3,Sock Shop,f4,faultline,2
+re3ss_carts_f4_4,RE3,Sock Shop,f4,biggest spike,1
+re3ss_carts_f4_4,RE3,Sock Shop,f4,"biggest spike, robust",1
+re3ss_front-end_f1_1,RE3,Sock Shop,f1,faultline,1
+re3ss_front-end_f1_1,RE3,Sock Shop,f1,biggest spike,1
+re3ss_front-end_f1_1,RE3,Sock Shop,f1,"biggest spike, robust",2
+re3ss_front-end_f1_2,RE3,Sock Shop,f1,faultline,1
+re3ss_front-end_f1_2,RE3,Sock Shop,f1,biggest spike,1
+re3ss_front-end_f1_2,RE3,Sock Shop,f1,"biggest spike, robust",2
+re3ss_front-end_f1_3,RE3,Sock Shop,f1,faultline,1
+re3ss_front-end_f1_3,RE3,Sock Shop,f1,biggest spike,1
+re3ss_front-end_f1_3,RE3,Sock Shop,f1,"biggest spike, robust",3
+re3ss_front-end_f2_1,RE3,Sock Shop,f2,faultline,1
+re3ss_front-end_f2_1,RE3,Sock Shop,f2,biggest spike,2
+re3ss_front-end_f2_1,RE3,Sock Shop,f2,"biggest spike, robust",2
+re3ss_front-end_f2_2,RE3,Sock Shop,f2,faultline,1
+re3ss_front-end_f2_2,RE3,Sock Shop,f2,biggest spike,2
+re3ss_front-end_f2_2,RE3,Sock Shop,f2,"biggest spike, robust",5
+re3ss_front-end_f2_3,RE3,Sock Shop,f2,faultline,1
+re3ss_front-end_f2_3,RE3,Sock Shop,f2,biggest spike,1
+re3ss_front-end_f2_3,RE3,Sock Shop,f2,"biggest spike, robust",3
+re3ss_front-end_f3_1,RE3,Sock Shop,f3,faultline,1
+re3ss_front-end_f3_1,RE3,Sock Shop,f3,biggest spike,2
+re3ss_front-end_f3_1,RE3,Sock Shop,f3,"biggest spike, robust",5
+re3ss_front-end_f3_2,RE3,Sock Shop,f3,faultline,1
+re3ss_front-end_f3_2,RE3,Sock Shop,f3,biggest spike,3
+re3ss_front-end_f3_2,RE3,Sock Shop,f3,"biggest spike, robust",2
+re3ss_front-end_f3_3,RE3,Sock Shop,f3,faultline,1
+re3ss_front-end_f3_3,RE3,Sock Shop,f3,biggest spike,4
+re3ss_front-end_f3_3,RE3,Sock Shop,f3,"biggest spike, robust",5
+re3ss_orders_f1_1,RE3,Sock Shop,f1,faultline,1
+re3ss_orders_f1_1,RE3,Sock Shop,f1,biggest spike,1
+re3ss_orders_f1_1,RE3,Sock Shop,f1,"biggest spike, robust",3
+re3ss_orders_f1_2,RE3,Sock Shop,f1,faultline,1
+re3ss_orders_f1_2,RE3,Sock Shop,f1,biggest spike,2
+re3ss_orders_f1_2,RE3,Sock Shop,f1,"biggest spike, robust",3
+re3ss_orders_f1_3,RE3,Sock Shop,f1,faultline,1
+re3ss_orders_f1_3,RE3,Sock Shop,f1,biggest spike,1
+re3ss_orders_f1_3,RE3,Sock Shop,f1,"biggest spike, robust",3
+re3ss_orders_f3_1,RE3,Sock Shop,f3,faultline,1
+re3ss_orders_f3_1,RE3,Sock Shop,f3,biggest spike,2
+re3ss_orders_f3_1,RE3,Sock Shop,f3,"biggest spike, robust",4
+re3ss_orders_f3_2,RE3,Sock Shop,f3,faultline,2
+re3ss_orders_f3_2,RE3,Sock Shop,f3,biggest spike,2
+re3ss_orders_f3_2,RE3,Sock Shop,f3,"biggest spike, robust",5
+re3ss_orders_f3_3,RE3,Sock Shop,f3,faultline,1
+re3ss_orders_f3_3,RE3,Sock Shop,f3,biggest spike,3
+re3ss_orders_f3_3,RE3,Sock Shop,f3,"biggest spike, robust",4
+re3ss_orders_f4_1,RE3,Sock Shop,f4,faultline,8
+re3ss_orders_f4_1,RE3,Sock Shop,f4,biggest spike,6
+re3ss_orders_f4_1,RE3,Sock Shop,f4,"biggest spike, robust",3
+re3ss_orders_f4_2,RE3,Sock Shop,f4,faultline,4
+re3ss_orders_f4_2,RE3,Sock Shop,f4,biggest spike,2
+re3ss_orders_f4_2,RE3,Sock Shop,f4,"biggest spike, robust",3
+re3ss_orders_f4_3,RE3,Sock Shop,f4,faultline,3
+re3ss_orders_f4_3,RE3,Sock Shop,f4,biggest spike,6
+re3ss_orders_f4_3,RE3,Sock Shop,f4,"biggest spike, robust",3
+re3tt_ts-auth-service_f1_1,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-auth-service_f1_1,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-auth-service_f1_1,RE3,Train Ticket,f1,"biggest spike, robust",1
+re3tt_ts-auth-service_f1_2,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-auth-service_f1_2,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-auth-service_f1_2,RE3,Train Ticket,f1,"biggest spike, robust",3
+re3tt_ts-auth-service_f1_3,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-auth-service_f1_3,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-auth-service_f1_3,RE3,Train Ticket,f1,"biggest spike, robust",3
+re3tt_ts-auth-service_f1_4,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-auth-service_f1_4,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-auth-service_f1_4,RE3,Train Ticket,f1,"biggest spike, robust",3
+re3tt_ts-auth-service_f2_1,RE3,Train Ticket,f2,faultline,1
+re3tt_ts-auth-service_f2_1,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-auth-service_f2_1,RE3,Train Ticket,f2,"biggest spike, robust",2
+re3tt_ts-auth-service_f2_2,RE3,Train Ticket,f2,faultline,1
+re3tt_ts-auth-service_f2_2,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-auth-service_f2_2,RE3,Train Ticket,f2,"biggest spike, robust",4
+re3tt_ts-auth-service_f2_3,RE3,Train Ticket,f2,faultline,2
+re3tt_ts-auth-service_f2_3,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-auth-service_f2_3,RE3,Train Ticket,f2,"biggest spike, robust",2
+re3tt_ts-auth-service_f2_4,RE3,Train Ticket,f2,faultline,1
+re3tt_ts-auth-service_f2_4,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-auth-service_f2_4,RE3,Train Ticket,f2,"biggest spike, robust",3
+re3tt_ts-auth-service_f3_1,RE3,Train Ticket,f3,faultline,4
+re3tt_ts-auth-service_f3_1,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-auth-service_f3_1,RE3,Train Ticket,f3,"biggest spike, robust",2
+re3tt_ts-auth-service_f3_2,RE3,Train Ticket,f3,faultline,4
+re3tt_ts-auth-service_f3_2,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-auth-service_f3_2,RE3,Train Ticket,f3,"biggest spike, robust",2
+re3tt_ts-auth-service_f3_3,RE3,Train Ticket,f3,faultline,5
+re3tt_ts-auth-service_f3_3,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-auth-service_f3_3,RE3,Train Ticket,f3,"biggest spike, robust",5
+re3tt_ts-auth-service_f3_4,RE3,Train Ticket,f3,faultline,4
+re3tt_ts-auth-service_f3_4,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-auth-service_f3_4,RE3,Train Ticket,f3,"biggest spike, robust",1
+re3tt_ts-auth-service_f4_1,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-auth-service_f4_1,RE3,Train Ticket,f4,biggest spike,1
+re3tt_ts-auth-service_f4_1,RE3,Train Ticket,f4,"biggest spike, robust",2
+re3tt_ts-auth-service_f4_2,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-auth-service_f4_2,RE3,Train Ticket,f4,biggest spike,1
+re3tt_ts-auth-service_f4_2,RE3,Train Ticket,f4,"biggest spike, robust",1
+re3tt_ts-auth-service_f4_3,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-auth-service_f4_3,RE3,Train Ticket,f4,biggest spike,2
+re3tt_ts-auth-service_f4_3,RE3,Train Ticket,f4,"biggest spike, robust",3
+re3tt_ts-route-service_f1_1,RE3,Train Ticket,f1,faultline,2
+re3tt_ts-route-service_f1_1,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-route-service_f1_1,RE3,Train Ticket,f1,"biggest spike, robust",2
+re3tt_ts-route-service_f1_2,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-route-service_f1_2,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-route-service_f1_2,RE3,Train Ticket,f1,"biggest spike, robust",3
+re3tt_ts-route-service_f1_3,RE3,Train Ticket,f1,faultline,1
+re3tt_ts-route-service_f1_3,RE3,Train Ticket,f1,biggest spike,1
+re3tt_ts-route-service_f1_3,RE3,Train Ticket,f1,"biggest spike, robust",2
+re3tt_ts-route-service_f2_1,RE3,Train Ticket,f2,faultline,1
+re3tt_ts-route-service_f2_1,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-route-service_f2_1,RE3,Train Ticket,f2,"biggest spike, robust",2
+re3tt_ts-route-service_f2_2,RE3,Train Ticket,f2,faultline,2
+re3tt_ts-route-service_f2_2,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-route-service_f2_2,RE3,Train Ticket,f2,"biggest spike, robust",1
+re3tt_ts-route-service_f2_3,RE3,Train Ticket,f2,faultline,1
+re3tt_ts-route-service_f2_3,RE3,Train Ticket,f2,biggest spike,1
+re3tt_ts-route-service_f2_3,RE3,Train Ticket,f2,"biggest spike, robust",3
+re3tt_ts-route-service_f3_1,RE3,Train Ticket,f3,faultline,1
+re3tt_ts-route-service_f3_1,RE3,Train Ticket,f3,biggest spike,2
+re3tt_ts-route-service_f3_1,RE3,Train Ticket,f3,"biggest spike, robust",4
+re3tt_ts-route-service_f3_2,RE3,Train Ticket,f3,faultline,1
+re3tt_ts-route-service_f3_2,RE3,Train Ticket,f3,biggest spike,2
+re3tt_ts-route-service_f3_2,RE3,Train Ticket,f3,"biggest spike, robust",2
+re3tt_ts-route-service_f3_3,RE3,Train Ticket,f3,faultline,1
+re3tt_ts-route-service_f3_3,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-route-service_f3_3,RE3,Train Ticket,f3,"biggest spike, robust",2
+re3tt_ts-route-service_f3_4,RE3,Train Ticket,f3,faultline,1
+re3tt_ts-route-service_f3_4,RE3,Train Ticket,f3,biggest spike,3
+re3tt_ts-route-service_f3_4,RE3,Train Ticket,f3,"biggest spike, robust",3
+re3tt_ts-route-service_f3_5,RE3,Train Ticket,f3,faultline,1
+re3tt_ts-route-service_f3_5,RE3,Train Ticket,f3,biggest spike,1
+re3tt_ts-route-service_f3_5,RE3,Train Ticket,f3,"biggest spike, robust",1
+re3tt_ts-route-service_f3_6,RE3,Train Ticket,f3,faultline,2
+re3tt_ts-route-service_f3_6,RE3,Train Ticket,f3,biggest spike,3
+re3tt_ts-route-service_f3_6,RE3,Train Ticket,f3,"biggest spike, robust",2
+re3tt_ts-route-service_f4_1,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-route-service_f4_1,RE3,Train Ticket,f4,biggest spike,1
+re3tt_ts-route-service_f4_1,RE3,Train Ticket,f4,"biggest spike, robust",2
+re3tt_ts-route-service_f4_2,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-route-service_f4_2,RE3,Train Ticket,f4,biggest spike,1
+re3tt_ts-route-service_f4_2,RE3,Train Ticket,f4,"biggest spike, robust",3
+re3tt_ts-route-service_f4_3,RE3,Train Ticket,f4,faultline,1
+re3tt_ts-route-service_f4_3,RE3,Train Ticket,f4,biggest spike,1
+re3tt_ts-route-service_f4_3,RE3,Train Ticket,f4,"biggest spike, robust",2
