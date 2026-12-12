@@ -46,9 +46,9 @@ function show(index) {
       cards[i].append(el("div", { className: "why", textContent: `faultline ranks it ${s.ours} of ${incident.total}. By spike, ${s.spike}.` }));
     });
     const cause = incident.services.find((s) => s.cause);
-    const tool = cause.ours === 1 ? `faultline put it first: its ${cause.metric} moved by ${cause.shift} times the normal range and stayed there.` : `faultline got this one wrong and ranked it ${cause.ours}.`;
+    const tool = cause.ours === 1 ? `faultline put it first: its ${cause.metric} moved by ${cause.shift > 100 ? "over 100" : cause.shift} times its normal range and stayed there.` : `faultline got this one wrong and ranked it ${cause.ours}.`;
     const spike = cause.spike === 1 ? " The biggest spike was right too." : ` The biggest spike ranked it ${cause.spike}.`;
-    verdict.textContent = `${choice.cause ? "Right." : "Not that one."} It was ${cause.name} (${incident.fault.toLowerCase()}). ${tool}${cause.ours === 1 || cause.spike === 1 ? spike : ""}`;
+    verdict.textContent = `${choice.cause ? "Right." : "Not that one."} It was ${cause.name} (${incident.fault[0].toLowerCase() + incident.fault.slice(1)}). ${tool}${cause.ours === 1 || cause.spike === 1 ? spike : ""}`;
   }
   $("task").replaceChildren(el("p", { className: "note", textContent: `${incident.system}, ${incident.total} services. Showing ${incident.services.length} of them.` }), verdict, el("div", { className: "runs" }, ...cards));
 }
