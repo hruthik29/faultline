@@ -90,7 +90,7 @@ wheels = [
 ]
 
 [[package]]
-name = "faultline"
+name = "outage-root-cause"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

@@ -1,5 +1,5 @@
 services:
   - type: web
-    name: faultline
+    name: outage-root-cause
     runtime: static
     staticPublishPath: site

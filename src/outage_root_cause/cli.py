@@ -1,4 +1,4 @@
-"""faultline diagnose | benchmark"""
+"""outage-root-cause diagnose | benchmark"""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from faultline.diagnose import GAP_SECONDS, WINDOW_SECONDS, diagnose
+from outage_root_cause.diagnose import GAP_SECONDS, WINDOW_SECONDS, diagnose
 
 
 def _diagnose(args: argparse.Namespace) -> int:
@@ -31,7 +31,7 @@ def _diagnose(args: argparse.Namespace) -> int:
 
 
 def _benchmark(args: argparse.Namespace) -> int:
-    from faultline.benchmark import METHODS, accuracy, ranks
+    from outage_root_cause.benchmark import METHODS, accuracy, ranks
 
     found = ranks(args.folder, METHODS, window=args.window, late=args.late)
     print(accuracy(found, "suite").to_string())
@@ -41,7 +41,7 @@ def _benchmark(args: argparse.Namespace) -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(prog="faultline")
+    parser = argparse.ArgumentParser(prog="outage-root-cause")
     commands = parser.add_subparsers(required=True)
     p = commands.add_parser("diagnose", help="rank services for one incident")
     p.add_argument("file", type=Path, help="CSV or Parquet: time, then service_metric columns")

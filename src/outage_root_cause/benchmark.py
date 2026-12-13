@@ -13,7 +13,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from faultline.diagnose import Floats, diagnose, split
+from outage_root_cause.diagnose import Floats, diagnose, split
 
 Ranker = Callable[[pd.DataFrame, float, float], list[str]]
 
@@ -28,7 +28,7 @@ def cases(folder: Path, suite: str | None = None) -> Iterator[tuple[Any, pd.Data
             yield case, metrics.loc[:, ~metrics.columns.duplicated()]
 
 
-def faultline(metrics: pd.DataFrame, alert: float, window: float) -> list[str]:
+def steady_shift(metrics: pd.DataFrame, alert: float, window: float) -> list[str]:
     return [s.service for s in diagnose(metrics, alert, window=window)]
 
 
@@ -67,7 +67,7 @@ def _by_best(before: pd.DataFrame, scores: Floats) -> list[str]:
 
 
 METHODS: dict[str, Ranker] = {
-    "faultline": faultline,
+    "this method": steady_shift,
     "biggest spike": biggest_spike,
     "biggest spike, robust": biggest_spike_robust,
 }

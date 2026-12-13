@@ -43,10 +43,10 @@ function show(index) {
         r.textContent = "Broke";
         r.classList.add("failed");
       }
-      cards[i].append(el("div", { className: "why", textContent: `faultline ranks it ${s.ours} of ${incident.total}. By spike, ${s.spike}.` }));
+      cards[i].append(el("div", { className: "why", textContent: `This method ranks it ${s.ours} of ${incident.total}. By spike, ${s.spike}.` }));
     });
     const cause = incident.services.find((s) => s.cause);
-    const tool = cause.ours === 1 ? `faultline put it first: its ${cause.metric} moved by ${cause.shift > 100 ? "over 100" : cause.shift} times its normal range and stayed there.` : `faultline got this one wrong and ranked it ${cause.ours}.`;
+    const tool = cause.ours === 1 ? `This method put it first: its ${cause.metric} moved by ${cause.shift > 100 ? "over 100" : cause.shift} times its normal range and stayed there.` : `This method got this one wrong and ranked it ${cause.ours}.`;
     const spike = cause.spike === 1 ? " The biggest spike was right too." : ` The biggest spike ranked it ${cause.spike}.`;
     verdict.textContent = `${choice.cause ? "Right." : "Not that one."} It was ${cause.name} (${incident.fault[0].toLowerCase() + incident.fault.slice(1)}). ${tool}${cause.ours === 1 || cause.spike === 1 ? spike : ""}`;
   }
@@ -57,14 +57,14 @@ show(0);
 
 const pct = (v) => `${Math.round(v * 100)}%`;
 const re2 = summary.suites.find((s) => s.suite === "RE2");
-for (const [value, text] of [[pct(re2.faultline[0]), "faultline names the cause first"], [pct(re2["biggest spike"][0]), "for the biggest spike, with a perfectly timed alert"], [pct(summary.late[1]["biggest spike"]), "for the biggest spike, with an alert one minute late"]])
+for (const [value, text] of [[pct(re2["this method"][0]), "this method names the cause first"], [pct(re2["biggest spike"][0]), "for the biggest spike, with a perfectly timed alert"], [pct(summary.late[1]["biggest spike"]), "for the biggest spike, with an alert one minute late"]])
   $("stats").append(el("div", { className: "stat" }, el("b", { textContent: value }), el("span", { textContent: text })));
 
-const LINES = [["biggest spike, robust", "var(--third)"], ["biggest spike", "var(--one)"], ["faultline", "var(--many)"]];
+const LINES = [["biggest spike, robust", "var(--third)"], ["biggest spike", "var(--one)"], ["this method", "var(--many)"]];
 function draw() {
   const W = Math.max(320, $("chart").clientWidth - 20), H = 300, L = 48, R = 20, T = 14, B = 46, rows = summary.late;
   const x = (late) => L + (late / 180) * (W - L - R), y = (v) => T + (1 - v) * (H - T - B);
-  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "As the alert gets later, faultline stays near 93% while the biggest spike falls from 76% to 7%." });
+  const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "As the alert gets later, this method stays near 93% while the biggest spike falls from 76% to 7%." });
   for (const v of [0, 0.25, 0.5, 0.75, 1]) root.append(svg("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: "var(--line)" }), svg("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end" }, pct(v)));
   for (const r of rows) root.append(svg("text", { x: x(r.late), y: H - 24, "text-anchor": r.late === 180 ? "end" : "middle" }, r.late ? `${r.late / 60} min` : "0"));
   root.append(svg("text", { x: (L + W - R) / 2, y: H - 5, "text-anchor": "middle" }, "How late the alert is"));
@@ -91,5 +91,5 @@ addEventListener("resize", draw);
 
 const NAMES = { RE1: "RE1, used to build it", RE2: "RE2, fair test", RE3: "RE3, fair test, code bugs" };
 $("table").append(
-  el("tr", {}, ...["Recordings", "Outages", "faultline first", "faultline top 3", "Spike first", "Spike top 3"].map((t) => el("th", { textContent: t }))),
-  ...summary.suites.map((s) => el("tr", {}, ...[NAMES[s.suite], s.cases, pct(s.faultline[0]), pct(s.faultline[1]), pct(s["biggest spike"][0]), pct(s["biggest spike"][1])].map((t) => el("td", { textContent: t })))));
+  el("tr", {}, ...["Recordings", "Outages", "This method first", "This method top 3", "Spike first", "Spike top 3"].map((t) => el("th", { textContent: t }))),
+  ...summary.suites.map((s) => el("tr", {}, ...[NAMES[s.suite], s.cases, pct(s["this method"][0]), pct(s["this method"][1]), pct(s["biggest spike"][0]), pct(s["biggest spike"][1])].map((t) => el("td", { textContent: t })))));

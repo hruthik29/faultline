@@ -11,7 +11,7 @@
     0.253,
     0.733
    ],
-   "faultline": [
+   "this method": [
     0.923,
     0.973
    ]
@@ -27,7 +27,7 @@
     0.285,
     0.867
    ],
-   "faultline": [
+   "this method": [
     0.926,
     0.97
    ]
@@ -43,7 +43,7 @@
     0.133,
     0.833
    ],
-   "faultline": [
+   "this method": [
     0.744,
     0.933
    ]
@@ -54,28 +54,28 @@
    "late": 0,
    "biggest spike": 0.759,
    "biggest spike, robust": 0.285,
-   "faultline": 0.926,
+   "this method": 0.926,
    "without the gap": 0.93
   },
   {
    "late": 60,
    "biggest spike": 0.23,
    "biggest spike, robust": 0.259,
-   "faultline": 0.93,
+   "this method": 0.93,
    "without the gap": 0.944
   },
   {
    "late": 120,
    "biggest spike": 0.1,
    "biggest spike, robust": 0.252,
-   "faultline": 0.937,
+   "this method": 0.937,
    "without the gap": 0.878
   },
   {
    "late": 180,
    "biggest spike": 0.07,
    "biggest spike, robust": 0.222,
-   "faultline": 0.922,
+   "this method": 0.922,
    "without the gap": 0.793
   }
  ],
@@ -83,27 +83,27 @@
   {
    "window": 15,
    "biggest spike": 0.537,
-   "faultline": 0.263
+   "this method": 0.263
   },
   {
    "window": 30,
    "biggest spike": 0.744,
-   "faultline": 0.578
+   "this method": 0.578
   },
   {
    "window": 60,
    "biggest spike": 0.781,
-   "faultline": 0.856
+   "this method": 0.856
   },
   {
    "window": 120,
    "biggest spike": 0.774,
-   "faultline": 0.893
+   "this method": 0.893
   },
   {
    "window": 300,
    "biggest spike": 0.759,
-   "faultline": 0.926
+   "this method": 0.926
   }
  ],
  "fault": {

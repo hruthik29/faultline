@@ -8,8 +8,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from faultline.benchmark import biggest_spike
-from faultline.diagnose import diagnose
+from outage_root_cause.benchmark import biggest_spike
+from outage_root_cause.diagnose import diagnose
 
 ALERT = 1200
 
@@ -66,7 +66,8 @@ def test_bad_input_is_refused(incident: pd.DataFrame) -> None:
 def test_command_line(incident: pd.DataFrame, tmp_path: Path) -> None:
     file = tmp_path / "metrics.csv"
     incident.to_csv(file, index=False)
-    command = [sys.executable, "-m", "faultline.cli", "diagnose", str(file), "--alert", str(ALERT)]
+    command = [sys.executable, "-m", "outage_root_cause.cli", "diagnose", str(file)]
+    command += ["--alert", str(ALERT)]
     done = subprocess.run(command, capture_output=True, text=True)
     assert done.returncode == 0, done.stderr
     assert done.stdout.startswith("1. orders")

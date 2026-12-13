@@ -1,5 +1,5 @@
 [project]
-name = "faultline"
+name = "outage-root-cause"
 version = "0.1.0"
 description = "Ranks the services most likely to have caused an incident, from metrics alone"
 readme = "README.md"
@@ -11,14 +11,14 @@ dependencies = ["numpy>=2", "pandas>=2.2"]
 dev = ["pytest>=8", "pyarrow>=17", "ruff>=0.6", "mypy>=1.11"]
 
 [project.scripts]
-faultline = "faultline.cli:main"
+outage-root-cause = "outage_root_cause.cli:main"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/faultline"]
+packages = ["src/outage_root_cause"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -31,7 +31,7 @@ select = ["E", "F", "I", "B", "UP", "SIM"]
 
 [tool.mypy]
 strict = true
-packages = ["faultline"]
+packages = ["outage_root_cause"]
 
 [[tool.mypy.overrides]]
 module = ["pandas.*"]
