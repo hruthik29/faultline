@@ -1,6 +1,6 @@
-# outage-root-cause
+# Outage Root Cause
 
-[![ci](https://github.com/hruthik29/outage-root-cause/actions/workflows/ci.yml/badge.svg)](https://github.com/hruthik29/outage-root-cause/actions/workflows/ci.yml)
+[![ci](https://github.com/hruthik29/OutageRootCause/actions/workflows/ci.yml/badge.svg)](https://github.com/hruthik29/OutageRootCause/actions/workflows/ci.yml)
 
 Names the service that caused an outage, from metrics alone.
 
@@ -8,7 +8,7 @@ When one service fails, its neighbours spike too, so ranking by the biggest spik
 bystanders. This tool looks for the service whose metrics moved and **stayed** moved. It needs no
 training, service map or language model.
 
-**[Diagnose a real outage yourself](https://hruthik29.github.io/outage-root-cause/)**
+**[Diagnose a real outage yourself](https://hruthik29.github.io/OutageRootCause/)**
 
 ![Five services during an outage, with the cause marked](docs/screenshot.png)
 
@@ -58,7 +58,7 @@ step in BARO. Neither stands in for a full published method.
 ## Use it
 
 ```sh
-uvx --from git+https://github.com/hruthik29/outage-root-cause outage-root-cause diagnose metrics.csv --alert 1705353900
+uvx --from git+https://github.com/hruthik29/OutageRootCause outage-root-cause diagnose metrics.csv --alert 1705353900
 ```
 
 The file has a `time` column in seconds, then one column per metric named `service_metric`, such as
